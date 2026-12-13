@@ -118,6 +118,13 @@ p + p { margin-top: .45rem; }
 .directory .rows { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
 .book-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; align-items: start; }
 .status-label select { min-width: 7.1rem; }
+.artwork { margin: .5rem 0; }
+.artwork img { display: block; width: 100%; max-height: 18rem; object-fit: contain; object-position: left center; border-radius: .35rem; }
+.artwork figcaption { margin-top: .32rem; }
+.book-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); gap: .5rem; margin: .5rem 0 .85rem; }
+.book-gallery figure { border: 1px solid var(--border); border-radius: .42rem; padding: .48rem; margin: 0; background: var(--panel); }
+.book-gallery img { height: 10rem; object-position: center; }
+.row .refs { margin-top: .4rem; }
 footer { display: flex; flex-wrap: wrap; gap: .5rem 1rem; color: var(--muted); font-size: .86rem; border-top: 1px solid var(--border); margin-top: 1.35rem; padding: .78rem 0 1rem; }
 @media (max-width: 820px) {
   .masthead-inner { align-items: start; flex-direction: column; justify-content: center; gap: .35rem; padding: .75rem 0 .38rem; }

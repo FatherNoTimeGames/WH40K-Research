@@ -33,6 +33,10 @@ for (const items of index.values()) {
   }
 }
 for (const source of catalog.sources) assert.equal(new URL(source.url).protocol, 'https:');
+for (const art of catalog.artwork ?? []) {
+  assert(text(art.credit) && text(art.alt), `Incomplete artwork credit: ${art.id}`);
+  for (const url of [art.url, art.sourceUrl]) assert.equal(new URL(url).protocol, 'https:');
+}
 for (const [id, status] of Object.entries(catalog.progress)) {
   reference('works', id, 'reading baseline');
   assert(['unread', 'listening', 'finished'].includes(status), `Invalid status: ${id}`);
@@ -78,6 +82,7 @@ for (const event of catalog.events) {
 for (const character of catalog.characters) {
   for (const id of character.affiliations) reference('legions', id, character.id);
   assert(character.citations.length, `Missing character citations: ${character.id}`);
+  if (character.artwork) reference('artwork', character.artwork, character.id);
 }
 for (const legion of catalog.legions) {
   for (const id of legion.commanders) reference('characters', id, legion.id);
@@ -96,6 +101,16 @@ for (const work of catalog.works) {
   if (work.audioSource) reference('sources', work.audioSource, work.id);
   assert(Number.isFinite(work.chronologyOrder) && text(work.chronology), `Missing work chronology: ${work.id}`);
   validateRoute(work);
+  if (!work.recap) continue;
+  assert(work.recap.length && work.characters.length, `Incomplete recap: ${work.id}`);
+  for (const id of work.characters) reference('characters', id, work.id);
+  for (const entry of work.recap) {
+    assert(text(entry.title) && text(entry.body) && entry.citations.length, `Incomplete recap entry: ${work.id}`);
+    for (const { source, locator } of entry.citations) {
+      reference('sources', source, work.id);
+      assert(text(locator), `Missing recap locator: ${work.id}`);
+    }
+  }
 }
 
 for (const name of ['README.md', 'docs/index.md', 'docs/status.md', 'docs/method.md', 'docs/reading.md']) {

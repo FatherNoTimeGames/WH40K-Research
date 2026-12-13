@@ -6,6 +6,8 @@ Start with [project status](status.md), then update the relevant record in [the 
 
 Cite a work and its chapter, section or page for the claim it supports. Record the material consulted, including official extract, publisher synopsis, campaign supplement, or fan reference. For conflicting accounts, preserve both claims, locators, and date labels. A fan reference can locate material and identify work awaiting verification.
 
+Book recaps use the work’s `recap` and `characters` fields. The recap opens after the work is marked finished. The `artwork` register credits the artist or publisher, keeps a source link, and names the person or scene actually shown. Artwork supports visual identification independently of the claims.
+
 ## Chronology and spoilers
 
 Each event has an era, campaign, place, short summary and significance, and linked characters and Legions. Store the supported relative order in `order`, separate from the date label and its certainty. Date labels can be exact, approximate, relative, disputed, or unknown. Where ordering remains uncertain, retain the uncertainty in the label and document the placement in its citations. Start with event, profile and place records in the reader’s completed works. When a record contains future context, set `revealAfter` to the relevant work. If details unfold across several works, add separately gated records or claims. Apply the gate to a linked source when its title or landing page reveals later story details.

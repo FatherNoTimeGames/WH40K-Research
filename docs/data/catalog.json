@@ -245,15 +245,15 @@
     {
       "id": "word-bearers",
       "name": "Word Bearers",
-      "revealAfter": "false-gods",
+      "revealAfter": "horus-rising",
       "kind": "legion",
       "number": "XVII",
-      "summary": "Erebus serves as a chaplain of this Legion.",
+      "summary": "The XVII Legion. Its First Chaplain Erebus travels with Horus’s expedition.",
       "commanders": [],
       "citations": [
         {
-          "source": "false-gods",
-          "locator": "Read It Because (publisher synopsis)"
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae, Word Bearers"
         }
       ]
     }
@@ -263,46 +263,189 @@
       "id": "horus",
       "name": "Horus Lupercal",
       "revealAfter": "horus-rising",
+      "role": "Warmaster · Primarch of the Luna Wolves",
+      "summary": "Horus commands the Great Crusade after the Emperor returns to Terra. He wins loyalty through personal attention and humour as well as command. Remember him here as the leader who insists on talking to the Interex, even when his captains want to attack.",
       "affiliations": [
         "luna-wolves"
       ],
-      "summary": "Warmaster and commander of the Luna Wolves.",
       "citations": [
         {
           "source": "horus-rising-text",
           "locator": "Part One, ch. 1, Horus and the 63rd Expedition"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part Three, chs. 1–4, negotiations and their collapse"
         }
-      ]
+      ],
+      "artwork": "horus-portrait"
     },
     {
       "id": "loken",
       "name": "Garviel Loken",
       "revealAfter": "horus-rising",
+      "role": "Luna Wolves · 10th Company · Mournival",
+      "summary": "The book’s main viewpoint. A conscientious captain, he takes Hastur Sejanus’s place on Horus’s advisory council and questions what the Crusade asks of him. At the Whisperheads, he confronts what has taken hold of his own sergeant, Jubal.",
       "affiliations": [
         "luna-wolves"
       ],
-      "summary": "A Luna Wolves captain whose account opens Horus Rising.",
       "citations": [
         {
           "source": "horus-rising-text",
-          "locator": "Part One, ch. 1, opening account"
+          "locator": "Part One, ch. 1, Loken’s opening account"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part One, chs. 3–4 and 7–10, induction and the Whisperheads"
+        }
+      ],
+      "artwork": "keeler-oath-scene"
+    },
+    {
+      "id": "abaddon",
+      "name": "Ezekyle Abaddon",
+      "revealAfter": "horus-rising",
+      "role": "Luna Wolves · First Captain · Mournival",
+      "summary": "The senior captain and the most forceful voice in the council. He wants Horus to act decisively against the Interex and sees their acceptance of alien peoples as reason enough to distrust them.",
+      "affiliations": [
+        "luna-wolves"
+      ],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae and Part One, ch. 4, the Mournival"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part Three, ch. 2, the disagreement over the Interex"
+        }
+      ],
+      "artwork": "keeler-oath-scene"
+    },
+    {
+      "id": "torgaddon",
+      "name": "Tarik Torgaddon",
+      "revealAfter": "horus-rising",
+      "role": "Luna Wolves · 2nd Company · Mournival",
+      "summary": "The wisecracking captain who helps Loken find his footing. On Murder he leads the Luna Wolves relief force, refuses to indulge Eidolon’s arrogance, and strikes up a friendship with Saul Tarvitz.",
+      "affiliations": [
+        "luna-wolves"
+      ],
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, Torgaddon prompts Loken to tell his story"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae and Part Two, chs. 4–6, Murder relief"
+        }
+      ],
+      "artwork": "keeler-oath-scene"
+    },
+    {
+      "id": "aximand",
+      "name": "Horus Aximand",
+      "revealAfter": "horus-rising",
+      "role": "Luna Wolves · 5th Company · Mournival",
+      "summary": "The captain nicknamed Little Horus because he resembles the Warmaster. Aximand is one of the three sitting Mournival captains who bring Loken into the council.",
+      "affiliations": [
+        "luna-wolves"
+      ],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae and Part One, chs. 3–4, the four captains"
+        }
+      ],
+      "artwork": "keeler-oath-scene"
+    },
+    {
+      "id": "mersadie-oliton",
+      "name": "Mersadie Oliton",
+      "revealAfter": "horus-rising",
+      "role": "Remembrancer · Documentarist",
+      "summary": "A civilian sent to document the expedition. She earns Loken’s trust and records his account, giving him room to talk about the Crusade more candidly than he can in front of his peers.",
+      "affiliations": [],
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 3, Oliton identifies herself and interviews Loken"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part One, ch. 3, among the remembrancers"
+        }
+      ],
+      "artwork": "mersadie-portrait"
+    },
+    {
+      "id": "euphrati-keeler",
+      "name": "Euphrati Keeler",
+      "revealAfter": "horus-rising",
+      "role": "Remembrancer · Imagist",
+      "summary": "A photographer who records Loken’s oath of moment. At the Whisperheads her camera captures evidence of what happened to Jubal. The encounter shakes her deeply, and she privately turns to worship of the Emperor.",
+      "affiliations": [],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part One, chs. 7–9, oath and Whisperheads"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part Two, ch. 6, the picts and private prayer"
+        }
+      ],
+      "artwork": "keeler-oath-scene"
+    },
+    {
+      "id": "kyril-sindermann",
+      "name": "Kyril Sindermann",
+      "revealAfter": "horus-rising",
+      "role": "Primary Iterator · Loken’s mentor",
+      "summary": "An eloquent teacher of the secular Imperial Truth. Loken brings him doubts about conquest and, at the Whisperheads, both men face something their education struggles to explain.",
+      "affiliations": [],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part One, chs. 4 and 8–9, Loken’s doubts and the Whisperheads"
+        }
+      ]
+    },
+    {
+      "id": "ignace-karkasy",
+      "name": "Ignace Karkasy",
+      "revealAfter": "horus-rising",
+      "role": "Remembrancer · Poet",
+      "summary": "The outspoken poet who goes looking for the human cost of compliance in the conquered city. His reaction to the devastation gives the expedition a civilian voice far removed from its victory accounts.",
+      "affiliations": [],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part One, ch. 5, Malcontent"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part Two, ch. 3, Bad poetry"
         }
       ]
     },
     {
       "id": "erebus",
       "name": "Erebus",
-      "revealAfter": "false-gods",
+      "revealAfter": "horus-rising",
+      "role": "Word Bearers · First Chaplain",
+      "summary": "A visiting officer travelling with the expedition. The final chapter reveals that he has the anathame taken from the Interex, whose theft made the negotiations erupt into fighting.",
       "affiliations": [
         "word-bearers"
       ],
-      "summary": "A Word Bearers chaplain featured in False Gods.",
       "citations": [
         {
-          "source": "false-gods",
-          "locator": "Read It Because (publisher synopsis)"
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae and Part Three, ch. 4, Anathame"
         }
-      ]
+      ],
+      "artwork": "erebus-portrait"
     }
   ],
   "events": [
@@ -319,7 +462,10 @@
       },
       "characters": [
         "horus",
-        "loken"
+        "loken",
+        "abaddon",
+        "torgaddon",
+        "aximand"
       ],
       "legions": [
         "luna-wolves"
@@ -425,7 +571,63 @@
       "year": 2006,
       "audio": true,
       "focus": "Luna Wolves · Horus Lupercal, Garviel Loken",
-      "source": "horus-rising"
+      "source": "horus-rising",
+      "characters": [
+        "horus",
+        "loken",
+        "abaddon",
+        "torgaddon",
+        "aximand",
+        "mersadie-oliton",
+        "euphrati-keeler",
+        "kyril-sindermann",
+        "ignace-karkasy",
+        "erebus"
+      ],
+      "recap": [
+        {
+          "title": "The false Emperor and the Mournival",
+          "body": "The Emperor returns to Terra and leaves Horus in charge of the Great Crusade. On Sixty-Three Nineteen, the expedition meets a ruler who also calls himself the Emperor of Mankind. His guards kill the envoy Hastur Sejanus. The Luna Wolves storm the palace and Horus kills its ruler. Garviel Loken takes Sejanus’s place on the Mournival, the Warmaster’s four-captain advisory council.",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Part One, chs. 1–3, the High City and Sejanus"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 3–4 and 6, entry into the Mournival"
+            }
+          ]
+        },
+        {
+          "title": "The Whisperheads and Murder",
+          "body": "At the Whisperheads, Loken’s sergeant Jubal is possessed and turns on his own men. Euphrati Keeler photographs what happens, and Horus tells Loken the warp holds entities the Legion was never taught to expect. Later, the Luna Wolves join the Emperor’s Children and Blood Angels on the planet Murder against the Megarachnids. The Interex arrive and explain that the world was a quarantine for the creatures.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 7–10, the Whisperheads and Horus’s explanation"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, chs. 1 and 4–7, Murder"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Three, ch. 1, Interex warning beacons"
+            }
+          ]
+        },
+        {
+          "title": "The Interex and the anathame",
+          "body": "Horus sees a chance for peace with the Interex, a human civilisation that lives alongside alien peoples. Their people also know the danger they call Kaos. Talks collapse after a blade called the anathame is stolen from the Hall of Devices and the Interex blame the Imperials. The closing chapter reveals Erebus has the blade, while the Luna Wolves take the name Sons of Horus.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Three, chs. 1–4, Xenobia, the talks and their collapse"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "false-gods",
@@ -674,6 +876,47 @@
       "publisher": "Black Library",
       "consulted": "Audiobook contents",
       "url": "https://www.blacklibrary.com/the-horus-heresy/HH-Novel-Series/hh-war-without-end-ebook.html"
+    },
+    {
+      "id": "horus-rising-chapter-index",
+      "title": "Horus Rising",
+      "publisher": "Black Library",
+      "consulted": "Novel synopsis and chapter locators indexed by Lexicanum",
+      "url": "https://wh40k.lexicanum.com/wiki/Horus_Rising#Synopsis"
+    }
+  ],
+  "artwork": [
+    {
+      "id": "horus-portrait",
+      "name": "Horus Lupercal",
+      "alt": "Illustration of Warmaster Horus Lupercal in power armour",
+      "url": "https://artwork.40k.gallery/wp-content/uploads/2019/03/Horus-Lupercal.jpg",
+      "credit": "Fan art by Rachel Pierce",
+      "sourceUrl": "https://40k.gallery/horus-lupercal-2/"
+    },
+    {
+      "id": "mersadie-portrait",
+      "name": "Mersadie Oliton",
+      "alt": "Black-and-white portrait of Mersadie Oliton with a shaved head and a high collar",
+      "url": "https://artwork.40k.gallery/wp-content/uploads/2022/12/Mersadie-Oliton.jpg",
+      "credit": "Black Library portrait by Marta Dettlaff",
+      "sourceUrl": "https://40k.gallery/mersadie-oliton/"
+    },
+    {
+      "id": "keeler-oath-scene",
+      "name": "The Mournival at Loken’s oath",
+      "alt": "Fan interpretation of Euphrati Keeler’s pict of Loken taking his oath with the other Mournival captains in attendance",
+      "url": "https://40k.gallery/download-img.php?id=1223",
+      "credit": "Fan art by Elijah (Ilya) Gurenko",
+      "sourceUrl": "https://40k.gallery/oath-of-moment/"
+    },
+    {
+      "id": "erebus-portrait",
+      "name": "Erebus",
+      "alt": "Illustration of Erebus in armour with script across his scalp",
+      "url": "https://www.belloflostsouls.net/wp-content/uploads/2015/08/Erebus_HH_Book2.jpg",
+      "credit": "Forge World illustration",
+      "sourceUrl": "https://www.belloflostsouls.net/wp-content/uploads/2015/08/Erebus_HH_Book2.jpg"
     }
   ]
 }

@@ -53,7 +53,7 @@ function citations(items) {
     }
     const row = el('li');
     row.append(link(source.title, source.url));
-    row.append(' · ' + item.locator + (item.status ? ' · ' + item.status : ''));
+    row.append(' · ' + item.locator + (source.consulted ? ' · ' + source.consulted : '') + (item.status ? ' · ' + item.status : ''));
     list.append(row);
   }
   if (!list.childElementCount) return el('span');
@@ -272,6 +272,22 @@ function galacticMap(id) {
   if (selected && available(selected) && mapPoint(selected)) map.locate(mapPoint(selected));
 }
 
+function artwork(id) {
+  const art = records.artwork.get(id);
+  const figure = el('figure', 'artwork');
+  const image = el('img');
+  image.alt = art.alt;
+  image.loading = 'lazy';
+  image.referrerPolicy = 'no-referrer';
+  image.addEventListener('error', () => { image.hidden = true; });
+  image.src = art.url;
+
+  const caption = el('figcaption', 'muted');
+  caption.append(link(art.name, art.sourceUrl), ' · ' + art.credit);
+  figure.append(image, caption);
+  return figure;
+}
+
 function profiles(view, id) {
   const entries = catalog[view].filter(available);
   const layout = el('div', 'grid');
@@ -290,7 +306,10 @@ function profiles(view, id) {
   if (active) {
     const box = el('article', 'panel');
     if (active.number) box.append(el('div', 'kicker', active.number + ' Legion'));
-    box.append(el('h2', '', active.name), el('p', '', active.summary));
+    box.append(el('h2', '', active.name));
+    if (active.role) box.append(el('p', 'kicker', active.role));
+    if (active.artwork) box.append(artwork(active.artwork));
+    box.append(el('p', '', active.summary));
     if (active.affiliations) section(box, 'Affiliations', active.affiliations.map(key => records.legions.get(key)), 'legions');
     if (active.commanders) section(box, 'Commanders', active.commanders.map(key => records.characters.get(key)), 'characters');
     if (active.homeworlds) section(box, 'Homeworlds', active.homeworlds.map(key => records.places.get(key)), 'map');
@@ -304,8 +323,49 @@ function profiles(view, id) {
   get('content').append(layout);
 }
 
-function reading() {
+function bookRecap(work, content) {
+  const back = el('p', 'section-title');
+  back.append(link('Reading guide', slug('reading')));
+  content.append(back);
+  if (!finished(work.id) && !get('spoilers').checked) {
+    content.append(el('p', 'panel', 'Mark this book finished to open the recap.'));
+    return;
+  }
+
+  const plot = el('div', 'rows');
+  for (const entry of work.recap) {
+    const row = el('article', 'row');
+    row.append(el('h2', '', entry.title), el('p', '', entry.body), citations(entry.citations));
+    plot.append(row);
+  }
+  content.append(plot);
+
+  const characters = work.characters.map(id => records.characters.get(id)).filter(available);
+  content.append(el('h2', 'section-title', 'Characters'));
+  const art = el('div', 'book-gallery');
+  for (const id of new Set(characters.map(character => character.artwork).filter(Boolean))) {
+    art.append(artwork(id));
+  }
+  if (art.childElementCount) content.append(art);
+
+  const rows = el('div', 'rows');
+  for (const character of characters) {
+    const card = el('article', 'row');
+    const title = el('h3');
+    title.append(link(character.name, slug('characters', character.id)));
+    card.append(title, el('p', 'kicker', character.role), el('p', '', character.summary), citations(character.citations));
+    rows.append(card);
+  }
+  content.append(rows);
+}
+
+function reading(id) {
   const content = get('content');
+  const book = records.works.get(id);
+  if (book?.recap) {
+    bookRecap(book, content);
+    return;
+  }
   const modeBar = el('div', 'filters');
   modeBar.append(selection('View', [['route', 'Reading route'], ['publication', 'First publication']], readingMode, value => {
     readingMode = value;
@@ -324,6 +384,11 @@ function reading() {
     const after = work.after.filter(key => !finished(key)).map(key => records.works.get(key).name);
     const detail = readingMode === 'publication' ? String(work.year ?? 'First publication year to verify') : work.chronology;
     body.append(el('p', 'muted', [detail, work.audio ? 'Audiobook available' : '', after.length ? 'Listen after ' + after.join(', ') : ''].filter(Boolean).join(' · ')));
+    if (work.recap && (finished(work.id) || get('spoilers').checked)) {
+      const actions = el('p');
+      actions.append(link('Recap and characters', slug('reading', work.id)));
+      body.append(actions);
+    }
     if (finished(work.id)) {
       const source = records.sources.get(work.source);
       body.append(link('Publisher record', source.url));
@@ -380,8 +445,9 @@ function render() {
   const [name, id] = location.hash.slice(1).split('/');
   const view = Object.hasOwn(views, name) ? name : 'timeline';
   const [title, intro] = views[view];
-  get('title').textContent = title;
-  get('intro').textContent = intro;
+  const book = view === 'reading' ? records.works.get(id) : undefined;
+  get('title').textContent = book?.recap ? book.name : title;
+  get('intro').textContent = book?.recap ? records.series.get(book.series).name + ' · Book ' + book.number : intro;
   for (const item of document.querySelectorAll('[data-view]')) {
     if (item.dataset.view === view) item.setAttribute('aria-current', 'page');
     else item.removeAttribute('aria-current');
@@ -392,7 +458,7 @@ function render() {
   updateProgress();
   if (view === 'timeline') timeline(id);
   else if (view === 'map') galacticMap(id);
-  else if (view === 'reading') reading();
+  else if (view === 'reading') reading(id);
   else profiles(view, id);
 }
 
@@ -419,7 +485,7 @@ try {
     const from = new URL(event.oldURL).hash.split('/')[0];
     const to = new URL(event.newURL).hash.split('/')[0];
     render();
-    if (from !== to) window.scrollTo(0, 0);
+    if (from !== to || to === '#reading') window.scrollTo(0, 0);
   });
   get('spoilers').addEventListener('change', render);
 } catch (error) {
