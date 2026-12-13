@@ -6,7 +6,11 @@ Start with [project status](status.md), then update the relevant record in [the 
 
 Cite a work and its chapter, section or page for the claim it supports. Record the material consulted, including official extract, publisher synopsis, campaign supplement, or fan reference. For conflicting accounts, preserve both claims, locators, and date labels. A fan reference can locate material and identify work awaiting verification.
 
-Book recaps use the work’s `recap` and `characters` fields. The recap opens after the work is marked finished. The `artwork` register credits the artist or publisher, keeps a source link, and names the person or scene actually shown. Artwork supports visual identification independently of the claims.
+Book recaps use the work’s `recap` and `characters` fields. The recap opens after the work is marked finished. Each work’s character entry gives that book’s blurb and citations.
+
+Character profiles have a setting-focused summary, a role, Legion links when applicable, and one individual portrait. Add history and verified quotes with their own citations and `revealAfter` gates as the reading guide expands. The character index uses the general summary. The character subpage keeps history, quotations, and related records together.
+
+The `artwork` register credits the artist or publisher and keeps a source link for published art. When using a generated depiction, label it as interpretive and store the web asset under `docs/assets/portraits/`. Artwork supports visual identification independently of the claims.
 
 ## Chronology and spoilers
 

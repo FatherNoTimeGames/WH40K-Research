@@ -263,8 +263,8 @@
       "id": "horus",
       "name": "Horus Lupercal",
       "revealAfter": "horus-rising",
-      "role": "Warmaster · Primarch of the Luna Wolves",
-      "summary": "Horus commands the Great Crusade after the Emperor returns to Terra. He wins loyalty through personal attention and humour as well as command. Remember him here as the leader who insists on talking to the Interex, even when his captains want to attack.",
+      "role": "Primarch and commander",
+      "summary": "Primarch of the XVI Legion and the Emperor’s chosen Warmaster. He takes command of the Great Crusade after the Emperor withdraws to Terra.",
       "affiliations": [
         "luna-wolves"
       ],
@@ -278,14 +278,57 @@
           "locator": "Part Three, chs. 1–4, negotiations and their collapse"
         }
       ],
-      "artwork": "horus-portrait"
+      "artwork": "horus-portrait",
+      "history": [
+        {
+          "title": "The Emperor’s command",
+          "body": "Horus takes responsibility for the Great Crusade and leads the 63rd Expedition. After his envoy is killed on Sixty-Three Nineteen, he joins the assault and kills the world’s ruler.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 1–3, the 63rd Expedition and the assault"
+            }
+          ]
+        },
+        {
+          "title": "The Interex negotiations",
+          "body": "Horus seeks an agreement with the Interex over his captains’ objections. The theft of the anathame ends the talks. The XVI subsequently takes the name Sons of Horus.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Three, chs. 1–4, Xenobia and the change of Legion name"
+            }
+          ]
+        },
+        {
+          "title": "The Davin campaign",
+          "body": "Horus leads the expedition back to Davin and is grievously wounded during the fighting.",
+          "revealAfter": "false-gods",
+          "citations": [
+            {
+              "source": "false-gods",
+              "locator": "The Story, publisher synopsis; Davin campaign"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Not so formal, please, captain.",
+          "revealAfter": "horus-rising",
+          "source": "horus-rising-text",
+          "locator": "Official extract, p. 28, Horus addresses Loken after the palace assault"
+        }
+      ]
     },
     {
       "id": "loken",
       "name": "Garviel Loken",
       "revealAfter": "horus-rising",
-      "role": "Luna Wolves · 10th Company · Mournival",
-      "summary": "The book’s main viewpoint. A conscientious captain, he takes Hastur Sejanus’s place on Horus’s advisory council and questions what the Crusade asks of him. At the Whisperheads, he confronts what has taken hold of his own sergeant, Jubal.",
+      "role": "10th Company captain · Mournival",
+      "summary": "An Astartes officer who wrestles openly with the moral questions raised by the Great Crusade and serves as one of Horus’s four advisers.",
       "affiliations": [
         "luna-wolves"
       ],
@@ -299,14 +342,57 @@
           "locator": "Part One, chs. 3–4 and 7–10, induction and the Whisperheads"
         }
       ],
-      "artwork": "keeler-oath-scene"
+      "artwork": "loken-portrait",
+      "history": [
+        {
+          "title": "The palace assault",
+          "body": "Loken leads his company into the High City’s palace, reaches its throne room, and witnesses Horus kill the ruler who claims to be the Emperor.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Official extract, pp. 14–29, palace assault"
+            }
+          ]
+        },
+        {
+          "title": "Joining the Mournival",
+          "body": "After Hastur Sejanus dies, the other captains invite Loken to take his place. Loken talks through his doubts about the campaign with the Iterator Kyril Sindermann.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 3–4, nomination and induction"
+            }
+          ]
+        },
+        {
+          "title": "The Whisperheads",
+          "body": "Loken faces the possessed Jubal and later learns from Horus that entities in the warp can threaten people who have no psychic powers.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 7–10, the Whisperheads and Horus’s explanation"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "I was there, the day Horus slew the Emperor.",
+          "revealAfter": "horus-rising",
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, opening line; official extract, p. 3"
+        }
+      ]
     },
     {
       "id": "abaddon",
       "name": "Ezekyle Abaddon",
       "revealAfter": "horus-rising",
-      "role": "Luna Wolves · First Captain · Mournival",
-      "summary": "The senior captain and the most forceful voice in the council. He wants Horus to act decisively against the Interex and sees their acceptance of alien peoples as reason enough to distrust them.",
+      "role": "First Captain · Mournival",
+      "summary": "The XVI Legion’s senior company commander and one of Horus’s closest advisers. He is quick to press for decisive action when the expedition meets resistance.",
       "affiliations": [
         "luna-wolves"
       ],
@@ -320,14 +406,38 @@
           "locator": "Part Three, ch. 2, the disagreement over the Interex"
         }
       ],
-      "artwork": "keeler-oath-scene"
+      "artwork": "abaddon-portrait",
+      "history": [
+        {
+          "title": "The 1st Company at the High City",
+          "body": "Abaddon and Loken race to reach the palace. The 10th Company breaches it ahead of the First.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Official extract, pp. 14–15, Loken and Vipus in the palace"
+            }
+          ]
+        },
+        {
+          "title": "Advice to the Warmaster",
+          "body": "Abaddon helps bring Loken into the Mournival. At Xenobia he argues that the Interex’s integration of alien peoples makes them unacceptable allies.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, ch. 4; Part Three, ch. 2"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "torgaddon",
       "name": "Tarik Torgaddon",
       "revealAfter": "horus-rising",
-      "role": "Luna Wolves · 2nd Company · Mournival",
-      "summary": "The wisecracking captain who helps Loken find his footing. On Murder he leads the Luna Wolves relief force, refuses to indulge Eidolon’s arrogance, and strikes up a friendship with Saul Tarvitz.",
+      "role": "2nd Company captain · Mournival",
+      "summary": "An Astartes officer known for his irreverent humour. His friendship with Loken helps bring the 10th Company captain into Horus’s inner circle.",
       "affiliations": [
         "luna-wolves"
       ],
@@ -341,14 +451,38 @@
           "locator": "Dramatis Personae and Part Two, chs. 4–6, Murder relief"
         }
       ],
-      "artwork": "keeler-oath-scene"
+      "artwork": "torgaddon-portrait",
+      "history": [
+        {
+          "title": "A friend in the Mournival",
+          "body": "Torgaddon helps recruit Loken into the Warmaster’s advisory council. He also points the documentarist Mersadie Oliton toward Loken’s account of the High City.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 3–4, Loken’s interview and induction"
+            }
+          ]
+        },
+        {
+          "title": "The relief of Murder",
+          "body": "Torgaddon leads the Luna Wolves relief force, clashes with the Emperor’s Children commander Eidolon and develops a rapport with Saul Tarvitz.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, chs. 4–6, Murder relief"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "aximand",
       "name": "Horus Aximand",
       "revealAfter": "horus-rising",
-      "role": "Luna Wolves · 5th Company · Mournival",
-      "summary": "The captain nicknamed Little Horus because he resembles the Warmaster. Aximand is one of the three sitting Mournival captains who bring Loken into the council.",
+      "role": "5th Company captain · Mournival",
+      "summary": "Nicknamed Little Horus for his resemblance to the Warmaster. One of the four captains who advises Horus during the Great Crusade.",
       "affiliations": [
         "luna-wolves"
       ],
@@ -358,14 +492,38 @@
           "locator": "Dramatis Personae and Part One, chs. 3–4, the four captains"
         }
       ],
-      "artwork": "keeler-oath-scene"
+      "artwork": "aximand-portrait",
+      "history": [
+        {
+          "title": "The High City assault",
+          "body": "Aximand is one of the four company captains chosen to spearhead the assault on the palace of Sixty-Three Nineteen.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 1–2, the four assault companies"
+            }
+          ]
+        },
+        {
+          "title": "A new adviser",
+          "body": "Aximand joins Abaddon and Torgaddon in welcoming Loken to the council as Sejanus’s replacement.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Dramatis Personae and Part One, chs. 3–4"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "mersadie-oliton",
       "name": "Mersadie Oliton",
       "revealAfter": "horus-rising",
       "role": "Remembrancer · Documentarist",
-      "summary": "A civilian sent to document the expedition. She earns Loken’s trust and records his account, giving him room to talk about the Crusade more candidly than he can in front of his peers.",
+      "summary": "A Terran civilian appointed to document the 63rd Expedition. Her interviews record what members of the Crusade saw and felt, including accounts the Astartes mainly share among themselves.",
       "affiliations": [],
       "citations": [
         {
@@ -377,14 +535,46 @@
           "locator": "Part One, ch. 3, among the remembrancers"
         }
       ],
-      "artwork": "mersadie-portrait"
+      "artwork": "mersadie-portrait",
+      "history": [
+        {
+          "title": "Assignment to the expedition",
+          "body": "The Council sends Oliton from Terra. At Torgaddon’s suggestion, she interviews Garviel Loken about his first-hand account of the palace assault.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Official extract, pp. 15–17, Oliton’s introduction and interview"
+            }
+          ]
+        },
+        {
+          "title": "Speaking up for Karkasy",
+          "body": "Oliton makes the case for Loken to sponsor Ignace Karkasy, whose verse offers a civilian account of the conquest.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, ch. 3, Bad poetry"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "official remembrancer",
+          "revealAfter": "horus-rising",
+          "source": "horus-rising-text",
+          "locator": "Official extract, p. 15, Oliton introduces herself"
+        }
+      ]
     },
     {
       "id": "euphrati-keeler",
       "name": "Euphrati Keeler",
       "revealAfter": "horus-rising",
       "role": "Remembrancer · Imagist",
-      "summary": "A photographer who records Loken’s oath of moment. At the Whisperheads her camera captures evidence of what happened to Jubal. The encounter shakes her deeply, and she privately turns to worship of the Emperor.",
+      "summary": "A civilian photographer attached to the 63rd Expedition. Her picts document the Crusade and preserve evidence of an encounter the expedition’s official account obscures.",
       "affiliations": [],
       "citations": [
         {
@@ -396,19 +586,95 @@
           "locator": "Part Two, ch. 6, the picts and private prayer"
         }
       ],
-      "artwork": "keeler-oath-scene"
+      "artwork": "euphrati-keeler-portrait",
+      "history": [
+        {
+          "title": "Documenting the Luna Wolves",
+          "body": "Keeler photographs Loken taking his oath before the assault on the Whisperhead Mountains.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, ch. 7, Keeler takes a pict"
+            }
+          ]
+        },
+        {
+          "title": "What the picts show",
+          "body": "At the Whisperheads she survives the attack and records what happens to Jubal. She later entrusts the evidence to Loken and privately prays to the Emperor.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 8–9; Part Two, ch. 6, Rare picts"
+            }
+          ]
+        },
+        {
+          "title": "At the Davin war council",
+          "body": "Keeler is present with Karkasy when the expedition returns to Davin.",
+          "revealAfter": "false-gods",
+          "citations": [
+            {
+              "source": "false-gods-text",
+              "locator": "Official extract, p. 14, war-council scene"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "When is the Warmaster going to get here?",
+          "revealAfter": "false-gods",
+          "source": "false-gods-text",
+          "locator": "Official extract, p. 14, Keeler to Karkasy at the Davin council"
+        }
+      ]
     },
     {
       "id": "kyril-sindermann",
       "name": "Kyril Sindermann",
       "revealAfter": "horus-rising",
-      "role": "Primary Iterator · Loken’s mentor",
-      "summary": "An eloquent teacher of the secular Imperial Truth. Loken brings him doubts about conquest and, at the Whisperheads, both men face something their education struggles to explain.",
+      "role": "Primary Iterator",
+      "summary": "The senior Iterator of the 63rd Expedition. He teaches and defends the secular Imperial Truth and serves as a mentor to Garviel Loken.",
       "affiliations": [],
       "citations": [
         {
           "source": "horus-rising-chapter-index",
           "locator": "Part One, chs. 4 and 8–9, Loken’s doubts and the Whisperheads"
+        }
+      ],
+      "artwork": "kyril-sindermann-portrait",
+      "history": [
+        {
+          "title": "Teaching the Imperial Truth",
+          "body": "Sindermann lectures the expedition on human unity and the secular purpose of the Great Crusade. Loken seeks his advice after the assault on Sixty-Three Nineteen.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 4 and 6, Loken and Sindermann"
+            }
+          ]
+        },
+        {
+          "title": "The Whisperheads",
+          "body": "He accompanies the expedition at the Whisperheads. The survivors’ account puts pressure on the explanations he teaches.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 8–10, the attack and aftermath"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Religion damned our species for thousands of years",
+          "revealAfter": "horus-rising",
+          "source": "horus-rising-sindermann-quote",
+          "locator": "Part One, ch. 4, Sindermann’s lecture on the Imperial Truth"
         }
       ]
     },
@@ -417,7 +683,7 @@
       "name": "Ignace Karkasy",
       "revealAfter": "horus-rising",
       "role": "Remembrancer · Poet",
-      "summary": "The outspoken poet who goes looking for the human cost of compliance in the conquered city. His reaction to the devastation gives the expedition a civilian voice far removed from its victory accounts.",
+      "summary": "A civilian poet with the 63rd Expedition. He writes about the people affected by the Crusade and gives voice to doubts its victory accounts leave out.",
       "affiliations": [],
       "citations": [
         {
@@ -428,14 +694,50 @@
           "source": "horus-rising-chapter-index",
           "locator": "Part Two, ch. 3, Bad poetry"
         }
+      ],
+      "artwork": "ignace-karkasy-portrait",
+      "history": [
+        {
+          "title": "The conquered city",
+          "body": "Karkasy walks through the High City after its capture and sees traces of the civilian resistance. Imperial soldiers assault him after he openly questions the Imperium’s permanence.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, ch. 5, Malcontent"
+            }
+          ]
+        },
+        {
+          "title": "Loken’s sponsorship",
+          "body": "Oliton asks Loken to support Karkasy’s work. Loken agrees to sponsor him while expecting him to keep telling the truth as he sees it.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, ch. 3, Bad poetry"
+            }
+          ]
+        },
+        {
+          "title": "Witness to the war council",
+          "body": "Loken authorises Karkasy to attend the expedition’s war council on Davin.",
+          "revealAfter": "false-gods",
+          "citations": [
+            {
+              "source": "false-gods-text",
+              "locator": "Official extract, pp. 13–14, Karkasy at the war council"
+            }
+          ]
+        }
       ]
     },
     {
       "id": "erebus",
       "name": "Erebus",
       "revealAfter": "horus-rising",
-      "role": "Word Bearers · First Chaplain",
-      "summary": "A visiting officer travelling with the expedition. The final chapter reveals that he has the anathame taken from the Interex, whose theft made the negotiations erupt into fighting.",
+      "role": "First Chaplain",
+      "summary": "A senior officer of the XVII Legion. He travels with the 63rd Expedition as a visitor and gains access to the Warmaster and his officers.",
       "affiliations": [
         "word-bearers"
       ],
@@ -445,7 +747,42 @@
           "locator": "Dramatis Personae and Part Three, ch. 4, Anathame"
         }
       ],
-      "artwork": "erebus-portrait"
+      "artwork": "erebus-portrait",
+      "history": [
+        {
+          "title": "Among the Luna Wolves",
+          "body": "Erebus accompanies Horus’s fleet with a diplomatic role while the expedition makes contact with the Interex.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Dramatis Personae; Part Three, chs. 1–4, the visiting chaplain"
+            }
+          ]
+        },
+        {
+          "title": "The anathame",
+          "body": "Erebus takes the anathame from the Interex Hall of Devices. The theft breaks the fragile negotiations.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Three, ch. 4, Anathame"
+            }
+          ]
+        },
+        {
+          "title": "The return to Davin",
+          "body": "Erebus brings news about the garrison at Davin, helping draw the expedition back to a world already brought into compliance.",
+          "revealAfter": "false-gods",
+          "citations": [
+            {
+              "source": "false-gods",
+              "locator": "Read It Because and The Story; Book 2, Davin campaign"
+            }
+          ]
+        }
+      ]
     }
   ],
   "events": [
@@ -573,16 +910,134 @@
       "focus": "Luna Wolves · Horus Lupercal, Garviel Loken",
       "source": "horus-rising",
       "characters": [
-        "horus",
-        "loken",
-        "abaddon",
-        "torgaddon",
-        "aximand",
-        "mersadie-oliton",
-        "euphrati-keeler",
-        "kyril-sindermann",
-        "ignace-karkasy",
-        "erebus"
+        {
+          "id": "horus",
+          "blurb": "Horus commands the Great Crusade after the Emperor returns to Terra. He wins loyalty through personal attention and humour as well as command. Remember him here as the leader who insists on talking to the Interex, even when his captains want to attack.",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Part One, ch. 1, Horus and the 63rd Expedition"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Three, chs. 1–4, negotiations and their collapse"
+            }
+          ]
+        },
+        {
+          "id": "loken",
+          "blurb": "The book’s main viewpoint. A conscientious captain, he takes Hastur Sejanus’s place on Horus’s advisory council and questions what the Crusade asks of him. At the Whisperheads, he confronts what has taken hold of his own sergeant, Jubal.",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Part One, ch. 1, Loken’s opening account"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 3–4 and 7–10, induction and the Whisperheads"
+            }
+          ]
+        },
+        {
+          "id": "abaddon",
+          "blurb": "The senior captain and the most forceful voice in the council. He wants Horus to act decisively against the Interex and sees their acceptance of alien peoples as reason enough to distrust them.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Dramatis Personae and Part One, ch. 4, the Mournival"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Three, ch. 2, the disagreement over the Interex"
+            }
+          ]
+        },
+        {
+          "id": "torgaddon",
+          "blurb": "The wisecracking captain who helps Loken find his footing. On Murder he leads the Luna Wolves relief force, refuses to indulge Eidolon’s arrogance, and strikes up a friendship with Saul Tarvitz.",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Part One, ch. 1, Torgaddon prompts Loken to tell his story"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Dramatis Personae and Part Two, chs. 4–6, Murder relief"
+            }
+          ]
+        },
+        {
+          "id": "aximand",
+          "blurb": "The captain nicknamed Little Horus because he resembles the Warmaster. Aximand is one of the three sitting Mournival captains who bring Loken into the council.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Dramatis Personae and Part One, chs. 3–4, the four captains"
+            }
+          ]
+        },
+        {
+          "id": "mersadie-oliton",
+          "blurb": "A civilian sent to document the expedition. She earns Loken’s trust and records his account, giving him room to talk about the Crusade more candidly than he can in front of his peers.",
+          "citations": [
+            {
+              "source": "horus-rising-text",
+              "locator": "Part One, ch. 3, Oliton identifies herself and interviews Loken"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, ch. 3, among the remembrancers"
+            }
+          ]
+        },
+        {
+          "id": "euphrati-keeler",
+          "blurb": "A photographer who records Loken’s oath of moment. At the Whisperheads her camera captures evidence of what happened to Jubal. The encounter shakes her deeply, and she privately turns to worship of the Emperor.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 7–9, oath and Whisperheads"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, ch. 6, the picts and private prayer"
+            }
+          ]
+        },
+        {
+          "id": "kyril-sindermann",
+          "blurb": "An eloquent teacher of the secular Imperial Truth. Loken brings him doubts about conquest and, at the Whisperheads, both men face something their education struggles to explain.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, chs. 4 and 8–9, Loken’s doubts and the Whisperheads"
+            }
+          ]
+        },
+        {
+          "id": "ignace-karkasy",
+          "blurb": "The outspoken poet who goes looking for the human cost of compliance in the conquered city. His reaction to the devastation gives the expedition a civilian voice far removed from its victory accounts.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part One, ch. 5, Malcontent"
+            },
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, ch. 3, Bad poetry"
+            }
+          ]
+        },
+        {
+          "id": "erebus",
+          "blurb": "A visiting officer travelling with the expedition. The final chapter reveals that he has the anathame taken from the Interex, whose theft made the negotiations erupt into fighting.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Dramatis Personae and Part Three, ch. 4, Anathame"
+            }
+          ]
+        }
       ],
       "recap": [
         {
@@ -883,6 +1338,13 @@
       "publisher": "Black Library",
       "consulted": "Novel synopsis and chapter locators indexed by Lexicanum",
       "url": "https://wh40k.lexicanum.com/wiki/Horus_Rising#Synopsis"
+    },
+    {
+      "id": "horus-rising-sindermann-quote",
+      "title": "Horus Rising",
+      "publisher": "Black Library",
+      "consulted": "Sindermann’s lecture excerpt indexed by Goodreads",
+      "url": "https://www.goodreads.com/quotes/839114-great-actions-have-shaped-our-society-sindermann-said-the-greatest"
     }
   ],
   "artwork": [
@@ -890,25 +1352,17 @@
       "id": "horus-portrait",
       "name": "Horus Lupercal",
       "alt": "Illustration of Warmaster Horus Lupercal in power armour",
-      "url": "https://artwork.40k.gallery/wp-content/uploads/2019/03/Horus-Lupercal.jpg",
-      "credit": "Fan art by Rachel Pierce",
-      "sourceUrl": "https://40k.gallery/horus-lupercal-2/"
+      "url": "https://cdna.artstation.com/p/assets/images/images/069/603/052/large/vitaly-perevoshikov-horus-2.jpg?1700547930",
+      "credit": "Fan art by Vitaly Perevoshikov",
+      "sourceUrl": "https://grohgrog.artstation.com/projects/aoV8Jq"
     },
     {
       "id": "mersadie-portrait",
       "name": "Mersadie Oliton",
-      "alt": "Black-and-white portrait of Mersadie Oliton with a shaved head and a high collar",
-      "url": "https://artwork.40k.gallery/wp-content/uploads/2022/12/Mersadie-Oliton.jpg",
+      "alt": "Portrait of Mersadie Oliton with an augmented cranium",
+      "url": "https://40k.gallery/download-img.php?id=106794",
       "credit": "Black Library portrait by Marta Dettlaff",
-      "sourceUrl": "https://40k.gallery/mersadie-oliton/"
-    },
-    {
-      "id": "keeler-oath-scene",
-      "name": "The Mournival at Loken’s oath",
-      "alt": "Fan interpretation of Euphrati Keeler’s pict of Loken taking his oath with the other Mournival captains in attendance",
-      "url": "https://40k.gallery/download-img.php?id=1223",
-      "credit": "Fan art by Elijah (Ilya) Gurenko",
-      "sourceUrl": "https://40k.gallery/oath-of-moment/"
+      "sourceUrl": "https://sturmmayer.artstation.com/projects/g2qgRQ"
     },
     {
       "id": "erebus-portrait",
@@ -917,6 +1371,59 @@
       "url": "https://www.belloflostsouls.net/wp-content/uploads/2015/08/Erebus_HH_Book2.jpg",
       "credit": "Forge World illustration",
       "sourceUrl": "https://www.belloflostsouls.net/wp-content/uploads/2015/08/Erebus_HH_Book2.jpg"
+    },
+    {
+      "id": "loken-portrait",
+      "name": "Garviel Loken",
+      "alt": "Portrait of Garviel Loken",
+      "url": "https://pbs.twimg.com/media/F_ygCYZX0AAP9Jo.jpg",
+      "credit": "Fan art by Alexey Potorochin",
+      "sourceUrl": "https://potoq.artstation.com/projects/6NV610"
+    },
+    {
+      "id": "abaddon-portrait",
+      "name": "Ezekyle Abaddon",
+      "alt": "Portrait of Ezekyle Abaddon",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/084/365/061/large/alexey-potorochin-abaddon11.jpg?1738181401",
+      "credit": "Fan art by Alexey Potorochin",
+      "sourceUrl": "https://potoq.artstation.com/projects/0leyky"
+    },
+    {
+      "id": "torgaddon-portrait",
+      "name": "Tarik Torgaddon",
+      "alt": "Portrait of Tarik Torgaddon",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/090/233/019/large/alexey-potorochin-t22.jpg?1753296417",
+      "credit": "Fan art by Alexey Potorochin",
+      "sourceUrl": "https://potoq.artstation.com/projects/8BgexE"
+    },
+    {
+      "id": "aximand-portrait",
+      "name": "Horus Aximand",
+      "alt": "Portrait of Horus Aximand",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/093/762/301/large/alexey-potorochin-ax33.webp?1763470737",
+      "credit": "Fan art by Alexey Potorochin",
+      "sourceUrl": "https://potoq.artstation.com/projects/zxL26d"
+    },
+    {
+      "id": "euphrati-keeler-portrait",
+      "name": "Euphrati Keeler",
+      "alt": "Portrait of Euphrati Keeler",
+      "url": "assets/portraits/euphrati-keeler.webp",
+      "credit": "AI-generated interpretive portrait"
+    },
+    {
+      "id": "kyril-sindermann-portrait",
+      "name": "Kyril Sindermann",
+      "alt": "Portrait of Kyril Sindermann",
+      "url": "assets/portraits/kyril-sindermann.webp",
+      "credit": "AI-generated interpretive portrait"
+    },
+    {
+      "id": "ignace-karkasy-portrait",
+      "name": "Ignace Karkasy",
+      "alt": "Portrait of Ignace Karkasy",
+      "url": "assets/portraits/ignace-karkasy.webp",
+      "credit": "AI-generated interpretive portrait"
     }
   ]
 }

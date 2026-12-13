@@ -23,19 +23,29 @@ function reference(collection, id, context) {
   return index.get(collection).get(id);
 }
 
+function validateCitations(citations, id) {
+  for (const { source, locator } of citations) {
+    reference('sources', source, id);
+    assert(text(locator), `Missing source locator in ${id}`);
+  }
+}
+
 for (const items of index.values()) {
   for (const item of items.values()) {
     if (item.revealAfter) reference('works', item.revealAfter, item.id);
-    for (const { source, locator } of item.citations ?? []) {
-      reference('sources', source, item.id);
-      assert(text(locator), `Missing source locator in ${item.id}`);
-    }
+    validateCitations(item.citations ?? [], item.id);
   }
 }
 for (const source of catalog.sources) assert.equal(new URL(source.url).protocol, 'https:');
 for (const art of catalog.artwork ?? []) {
   assert(text(art.credit) && text(art.alt), `Incomplete artwork credit: ${art.id}`);
-  for (const url of [art.url, art.sourceUrl]) assert.equal(new URL(url).protocol, 'https:');
+  if (art.url.startsWith('assets/portraits/')) {
+    assert(existsSync(new URL('docs/' + art.url, root)), `Missing local portrait: ${art.id}`);
+  } else {
+    assert.equal(new URL(art.url).protocol, 'https:');
+    assert(text(art.sourceUrl), `Missing art source: ${art.id}`);
+  }
+  if (art.sourceUrl) assert.equal(new URL(art.sourceUrl).protocol, 'https:');
 }
 for (const [id, status] of Object.entries(catalog.progress)) {
   reference('works', id, 'reading baseline');
@@ -79,10 +89,24 @@ for (const event of catalog.events) {
   assert(text(event.date.label) && text(event.significance) && event.citations.length, `Incomplete timeline record: ${event.id}`);
   assert(event.revealAfter, `Missing spoiler gate: ${event.id}`);
 }
+const portraits = new Set();
 for (const character of catalog.characters) {
   for (const id of character.affiliations) reference('legions', id, character.id);
-  assert(character.citations.length, `Missing character citations: ${character.id}`);
-  if (character.artwork) reference('artwork', character.artwork, character.id);
+  assert(text(character.role) && text(character.summary) && character.citations.length, `Incomplete character: ${character.id}`);
+  const art = reference('artwork', character.artwork, character.id);
+  assert(!portraits.has(art.url), `Shared portrait: ${character.id}`);
+  portraits.add(art.url);
+  assert(character.history.length, `Missing history: ${character.id}`);
+  for (const entry of character.history) {
+    assert(text(entry.title) && text(entry.body) && entry.citations.length, `Incomplete history item: ${character.id}`);
+    reference('works', entry.revealAfter, character.id);
+    validateCitations(entry.citations, character.id);
+  }
+  for (const quote of character.quotes ?? []) {
+    assert(text(quote.text), `Empty quote: ${character.id}`);
+    reference('works', quote.revealAfter, character.id);
+    validateCitations([quote], character.id);
+  }
 }
 for (const legion of catalog.legions) {
   for (const id of legion.commanders) reference('characters', id, legion.id);
@@ -103,13 +127,14 @@ for (const work of catalog.works) {
   validateRoute(work);
   if (!work.recap) continue;
   assert(work.recap.length && work.characters.length, `Incomplete recap: ${work.id}`);
-  for (const id of work.characters) reference('characters', id, work.id);
+  for (const entry of work.characters) {
+    const character = reference('characters', entry.id, work.id);
+    assert(text(entry.blurb) && entry.blurb !== character.summary && entry.citations.length, `Missing independent book blurb: ${entry.id}`);
+    validateCitations(entry.citations, work.id);
+  }
   for (const entry of work.recap) {
     assert(text(entry.title) && text(entry.body) && entry.citations.length, `Incomplete recap entry: ${work.id}`);
-    for (const { source, locator } of entry.citations) {
-      reference('sources', source, work.id);
-      assert(text(locator), `Missing recap locator: ${work.id}`);
-    }
+    validateCitations(entry.citations, work.id);
   }
 }
 
@@ -121,4 +146,4 @@ for (const name of ['README.md', 'docs/index.md', 'docs/status.md', 'docs/method
 for (const [, url] of read('docs/index.html').matchAll(/(?:src|href)="([^"]+)"/g)) {
   if (!url.startsWith('https:') && !url.startsWith('#')) assert(existsSync(new URL('docs/' + url, root)), `Missing page asset: ${url}`);
 }
-console.log(`Verified ${catalog.places.length} places, ${catalog.events.length} events, ${catalog.works.length} works, source links, and reading dependencies.`);
+console.log(`Verified ${catalog.places.length} places, ${catalog.events.length} events, ${catalog.characters.length} character profiles and portraits, ${catalog.works.length} works, sources, and reading dependencies.`);
