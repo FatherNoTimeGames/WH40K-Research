@@ -383,11 +383,11 @@
         },
         {
           "title": "The Serpent Lodge",
-          "body": "Erebus enters Horus’s visions and shows him a future designed to make him distrust the Emperor. Magnus exposes the deception, and Horus still chooses rebellion.",
+          "body": "Near death, Horus tells Petronella Vivar that Terra’s council is eroding his authority and that he fears his achievements will be forgotten. In the Serpent Lodge, Erebus turns those fears against the Emperor and offers Horus the chance to take his place. Horus recognises the trick and rejects Magnus’s warning, then begins planning his rebellion.",
           "citations": [
             {
               "source": "false-gods-chapter-index",
-              "locator": "Chs. 13–17"
+              "locator": "Ch. 10, the valediction; chs. 14 and 17, the vision and the choice; ch. 21, the secret meeting"
             }
           ],
           "revealAfter": "false-gods"
@@ -1189,7 +1189,7 @@
       "history": [
         {
           "title": "The Warsinger and a new command",
-          "body": "Garro is wounded by a Warsinger on Isstvan III and is assigned to the Eisenstein while the assault fleet prepares its next landing.",
+          "body": "Garro is wounded by a Warsinger during a raid at Isstvan Extremis. He is assigned to the Eisenstein while the assault force prepares to land on Isstvan III.",
           "citations": [
             {
               "source": "galaxy-in-flames-chapter-index",
@@ -1594,12 +1594,32 @@
           ]
         },
         {
-          "title": "The Serpent Lodge and Horus’s choice",
-          "body": "Abaddon and Aximand back the decision to take Horus to the Serpent Lodge. In the visions that follow, Erebus wears the face of the dead Hastur Sejanus and shows Horus a future in which the Emperor is worshipped and Horus is forgotten. Magnus exposes the impersonation and warns his brother that he is being manipulated. Horus recognises that the vision can be misleading and chooses rebellion anyway.",
+          "title": "What Horus fears losing",
+          "body": "Before the Lodge, Horus gives Petronella Vivar what he thinks will be his last testimony. He remembers the Emperor leaving him in charge of the Great Crusade and wonders which of his brothers ever accepted him as Warmaster. Now he takes orders from the Council of Terra and sees administrators taking over the Imperium he helped conquer. He fears that his authority is slipping and that everything he has achieved will fade from memory. Petronella points out that governing the territory they conquered was always going to require laws and administrators.",
           "citations": [
             {
               "source": "false-gods-chapter-index",
-              "locator": "Part Two, chs. 9–11, the Lodge decision; Part Three, chs. 13–17, visions and Magnus’s warning"
+              "locator": "Part Two, ch. 10, Horus’s valediction to Petronella Vivar"
+            }
+          ]
+        },
+        {
+          "title": "Erebus shows Horus a future that plays on those fears",
+          "body": "With the Apothecaries unable to save Horus, Abaddon and Aximand back taking him to the Serpent Lodge. Erebus enters the wounded Warmaster’s visions wearing the face of Hastur Sejanus, the dead captain Horus trusted. He shows Horus a future shrine where the Emperor and several of his sons are revered and Horus has no place. Erebus presents this as evidence that the Emperor left the Crusade to make himself a god. For Horus, the shrine gives a face to the future he already dreads. Magnus warns that what Horus is being shown can be shaped to mislead him.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Two, chs. 9–11, the decision to enter the Lodge; Part Three, ch. 14, the future shrine, and ch. 17, Magnus’s warning"
+            }
+          ]
+        },
+        {
+          "title": "Horus chooses to take the Emperor’s place",
+          "body": "When Magnus exposes Erebus, Horus says he already knew the figure was an impostor and that a vision without context can mislead. He distrusts Magnus too, accusing him of using forbidden warp powers and trying to dictate his choice. Horus insists that he makes his own fate. When Erebus says Lorgar was offered the warp’s power first, Horus feels a stab of jealousy. Erebus offers him the galaxy if he hands the Emperor over to the gods of the warp. His secret meeting at the end of the book shows where that choice leads. Erebus arranged the trap and gave Horus a reason to act on his fears. The novel leaves open what Horus would have done without that intervention.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Three, ch. 17, the choice; Part Four, ch. 21, the secret meeting"
             }
           ]
         },
@@ -1627,11 +1647,11 @@
       "characters": [
         {
           "id": "horus",
-          "blurb": "Temba’s blade nearly kills him. Erebus exploits his resentment and fear of being discarded, and Horus chooses to turn against the Emperor.",
+          "blurb": "Fears that Terra is taking away his authority and that the Crusade’s achievements will be forgotten. Erebus exploits those fears after the wound on Davin, and Horus chooses to overthrow the Emperor.",
           "citations": [
             {
               "source": "false-gods-chapter-index",
-              "locator": "Chs. 6–11 and 13–17, wound and visions"
+              "locator": "Ch. 10, the valediction; chs. 14 and 17, the vision and the choice; ch. 21, the secret meeting"
             }
           ]
         },
@@ -1748,8 +1768,18 @@
       },
       "recap": [
         {
-          "title": "Keeler wakes aboard the Vengeful Spirit",
-          "body": "Keeler wakes from the coma that followed the encounter in the archives. Some of the faithful already regard her as a living saint. Sindermann learns that she is in danger and enlists two members of the Dies Irae’s crew to get her away from Maggard.",
+          "title": "Who’s on which side",
+          "body": "Warmaster Horus Lupercal leads the Sons of Horus, formerly the Luna Wolves. Three other primarchs join him: Fulgrim of the Emperor’s Children, Mortarion of the Death Guard and Angron of the World Eaters. All four Legions contain Marines who stay loyal to the Emperor. Horus’s own council of captains, the Mournival, splits the same way it did over the Serpent Lodge. Garviel Loken and Tarik Torgaddon stay loyal to the Emperor. First Captain Ezekyle Abaddon and Horus “Little Horus” Aximand side with the Warmaster.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Dramatis Personae; Part One, ch. 7, the chosen assault force; Part Three, chs. 16–17, the Mournival confrontation"
+            }
+          ]
+        },
+        {
+          "title": "Keeler and the danger aboard the flagship",
+          "body": "After the encounter in the archives in False Gods, the Emperor’s worshippers see Euphrati Keeler, a pict recorder, as a saint. The chief astropath warns Kyril Sindermann that Keeler is in danger. He brings two crewmen from the Titan Dies Irae, Titus Cassar and Jonah Aruken, to help. They find Maggard, Petronella Vivar’s former bodyguard and now Horus’s enforcer, poised to kill her. Keeler wakes and holds him off long enough for them to take her into hiding aboard the Vengeful Spirit.",
           "citations": [
             {
               "source": "galaxy-in-flames-text",
@@ -1757,47 +1787,67 @@
             },
             {
               "source": "galaxy-in-flames-chapter-index",
-              "locator": "Part One, chs. 1–4, Keeler and the rescue"
+              "locator": "Part One, chs. 1–4, the sermon, warning and rescue"
             }
           ]
         },
         {
-          "title": "The purge is disguised as a compliance",
-          "body": "Horus gathers the Sons of Horus, the Emperor’s Children, the Death Guard and the World Eaters to put down a rebellion on Isstvan III. He hand-picks the companies he can least trust to follow him and sends them into the Choral City. Saul Tarvitz stays aboard, investigates the gun decks and realises that his own fleet is preparing to drop virus bombs on the assault force.",
+          "title": "A real rebellion gives Horus cover for a purge",
+          "body": "In a preliminary raid at Isstvan Extremis, a Warsinger wounds Death Guard captain Nathaniel Garro. He stays with the fleet in command of the frigate Eisenstein. On Isstvan III, the local governor has rebelled, giving Horus a reason to send a first wave into the Choral City. He fills it with troops from all four Legions whose loyalty to the Emperor makes them a threat to his plans. The Marines fight the local rebels in earnest. Lucius, an Emperor’s Children swordsman, kills the rebel governor and helps seize the Precentor’s Palace.",
           "citations": [
             {
               "source": "galaxy-in-flames-chapter-index",
-              "locator": "Chs. 5–8, selection for the first wave and the discovery of the virus bombs"
+              "locator": "Part One, chs. 5 and 7, the Warsinger and the first wave; Part Two, chs. 8–10, the battle for the palace"
             }
           ]
         },
         {
-          "title": "Tarvitz’s warning and the Eisenstein",
-          "body": "Tarvitz takes a Thunderhawk down to Isstvan III to warn those on the ground. Nathaniel Garro uses the Eisenstein to fire on his pursuers and covers his descent. The warning lets some of the troops find shelter before the virus strike and firestorm. Horus also orders the execution of the remembrancers aboard his flagship. Iacton Qruze helps Keeler, Oliton and Sindermann escape to Garro’s ship.",
+          "title": "Tarvitz gets a warning to the surface",
+          "body": "Emperor’s Children captain Saul Tarvitz stays with the fleet to investigate the choice of troops. He finds virus bombs being loaded and takes a Thunderhawk to warn the Marines below. His old friend Garro fires on the pursuing gunships and tells the fleet that Tarvitz is dead, letting him slip down to the city. Lucius helps relay the warning. Some troops reach sealed shelter before the bombs spread the virus. Horus then ignites the gas released by the dead, sweeping the city with a firestorm.",
           "citations": [
             {
               "source": "galaxy-in-flames-chapter-index",
-              "locator": "Chs. 9–13, Tarvitz reaches the surface and the civilians escape"
+              "locator": "Part One, ch. 7, Tarvitz stays behind; Part Two, chs. 8–12, the warning, virus bombs and firestorm"
             }
           ]
         },
         {
-          "title": "The survivors force a ground war",
-          "body": "Angron lands with his own troops to finish off the survivors. Horus is forced to commit more of his army to the surface. Tarvitz leads the loyalist defence around the Precentor’s Palace. Lucius, angered by Tarvitz’s rise, gives Eidolon a way into their defences in exchange for a place among the traitors.",
+          "title": "Qruze gets the civilians to Garro",
+          "body": "Keeler foresees the bombardment and shares what she sees with Sindermann and Mersadie Oliton, the documentarist assigned to Loken. Horus orders his men to kill the remembrancers aboard the flagship. Keeler leads the others to Iacton Qruze, an older Sons of Horus captain who helps them reach the hangar. Maggard intercepts them. Sindermann shoots him, giving Qruze the opening to finish him. The four reach the Eisenstein, and Garro escapes with them to carry word of the betrayal to Terra.",
           "citations": [
             {
               "source": "galaxy-in-flames-chapter-index",
-              "locator": "Chs. 12–16, Angron’s landing, the defence and Lucius’s betrayal"
+              "locator": "Part Two, chs. 10–13, Keeler’s premonition, the massacre and the escape"
             }
           ]
         },
         {
-          "title": "The Mournival turns on itself",
-          "body": "Abaddon fights Loken while Aximand kills Torgaddon. The Dies Irae brings down the building on the fighters before Abaddon can finish Loken, leaving him buried when the book ends. Horus withdraws his troops and bombards the city from orbit. Tarvitz and the remaining defenders face the fire knowing that the Eisenstein got away.",
+          "title": "Angron lands and Tarvitz rallies the survivors",
+          "body": "When Angron learns that some of his World Eaters survived, he goes down to kill them himself. Their captain, Ehrlen, urges Tarvitz to get away and lead the other survivors. Horus now has to send in more troops to support Angron, and Tarvitz rallies the defenders around the palace. The split reaches the Titan crew too. The Dies Irae survives because its commander, Turnet, has advance warning. When Cassar realises whose side Turnet is on and moves against him, his friend Aruken shoots him.",
           "citations": [
             {
               "source": "galaxy-in-flames-chapter-index",
-              "locator": "Chs. 16–17, the duels, the rubble and the final bombardment"
+              "locator": "Part Two, chs. 11–13, the Titan crew, Angron’s landing and the start of the ground war"
+            }
+          ]
+        },
+        {
+          "title": "Lucius sells out the palace",
+          "body": "Lucius and Tarvitz fought together at the palace, and Lucius helped warn the troops before the bombs fell. As the siege drags on, Lucius resents seeing Tarvitz earn the defenders’ loyalty. He makes a deal with Eidolon, the Emperor’s Children commander fighting for Horus, and helps him break into the palace in exchange for a place on his side. Tarvitz discovers the betrayal and duels him. Lucius escapes, and Tarvitz pulls the surviving defenders together again.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Part Two, chs. 10–11, taking the palace and relaying the warning; Part Three, chs. 14–16, Lucius’s deal and duel"
+            }
+          ]
+        },
+        {
+          "title": "Two duels and the final bombardment",
+          "body": "The four Mournival captains meet in the ruined parliament building. Abaddon fights Loken. Aximand kills Torgaddon, then leaves with Abaddon after the Dies Irae brings down the building. They believe Loken is dead, but he is alive beneath the rubble when he sees the last bombs falling. Horus pulls his troops back before this final strike. Tarvitz and the other survivors face it knowing their stand bought Garro time to get away.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Part Three, chs. 16–17, the duels, the collapse and the final strike"
             }
           ]
         }
