@@ -2,7 +2,7 @@
   "progress": {
     "horus-rising": "finished",
     "false-gods": "finished",
-    "galaxy-in-flames": "listening"
+    "galaxy-in-flames": "finished"
   },
   "eras": [
     {
@@ -231,7 +231,7 @@
       "revealAfter": "horus-rising",
       "kind": "legion",
       "number": "XVI",
-      "summary": "The Legion led by Warmaster Horus, serving with the 63rd Expedition.",
+      "summary": "The XVI Legion, commanded by Warmaster Horus and later renamed the Sons of Horus.",
       "commanders": [
         "horus"
       ],
@@ -239,6 +239,10 @@
         {
           "source": "horus-rising-text",
           "locator": "Part One, ch. 1, Loken's account of the campaign"
+        },
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Part Three, ch. 4, the Legion takes its new name"
         }
       ]
     },
@@ -254,6 +258,70 @@
         {
           "source": "horus-rising-chapter-index",
           "locator": "Dramatis Personae, Word Bearers"
+        }
+      ]
+    },
+    {
+      "id": "thousand-sons",
+      "name": "Thousand Sons",
+      "revealAfter": "false-gods",
+      "kind": "legion",
+      "number": "XV",
+      "summary": "The XV Legion, led by the primarch Magnus the Red.",
+      "commanders": [
+        "magnus"
+      ],
+      "citations": [
+        {
+          "source": "false-gods-chapter-index",
+          "locator": "Dramatis Personae"
+        }
+      ]
+    },
+    {
+      "id": "world-eaters",
+      "name": "World Eaters",
+      "revealAfter": "false-gods",
+      "kind": "legion",
+      "number": "XII",
+      "summary": "The XII Legion, led by Angron. It fights alongside the Sons of Horus against the Auretian Technocracy.",
+      "commanders": [
+        "angron"
+      ],
+      "citations": [
+        {
+          "source": "false-gods-chapter-index",
+          "locator": "Dramatis Personae"
+        }
+      ]
+    },
+    {
+      "id": "emperors-children",
+      "name": "Emperor’s Children",
+      "revealAfter": "horus-rising",
+      "kind": "legion",
+      "number": "III",
+      "summary": "The III Legion, led by Fulgrim. Its officers include Saul Tarvitz and Lucius.",
+      "commanders": [],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae, the Emperor’s Children"
+        }
+      ]
+    },
+    {
+      "id": "death-guard",
+      "name": "Death Guard",
+      "revealAfter": "galaxy-in-flames",
+      "kind": "legion",
+      "number": "XIV",
+      "summary": "The XIV Legion, led by Mortarion. Nathaniel Garro commands its 7th Company.",
+      "commanders": [],
+      "citations": [
+        {
+          "source": "galaxy-in-flames-chapter-index",
+          "locator": "Dramatis Personae"
         }
       ]
     }
@@ -312,6 +380,28 @@
               "locator": "The Story, publisher synopsis; Davin campaign"
             }
           ]
+        },
+        {
+          "title": "The Serpent Lodge",
+          "body": "Erebus enters Horus’s visions and shows him a future designed to make him distrust the Emperor. Magnus exposes the deception, and Horus still chooses rebellion.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 13–17"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "The Isstvan III purge",
+          "body": "Horus sends selected troops from four Legions into the Choral City and orders the bombardment. When the survivors hold out, he commits more troops before ordering a second orbital attack.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 7–13 and 17"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ],
       "quotes": [
@@ -376,6 +466,28 @@
               "locator": "Part One, chs. 7–10, the Whisperheads and Horus’s explanation"
             }
           ]
+        },
+        {
+          "title": "The anathame recovered",
+          "body": "Loken and Torgaddon recover the blade that wounded Horus. Loken recognises it from Xenobia and suspects a connection to Erebus.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Ch. 11"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "Buried in the Choral City",
+          "body": "Loken fights on the side of the survivors and is wounded by Abaddon. The Dies Irae brings the building down, leaving him underneath the ruins.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 16–17"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ],
       "quotes": [
@@ -429,6 +541,28 @@
               "locator": "Part One, ch. 4; Part Three, ch. 2"
             }
           ]
+        },
+        {
+          "title": "A decision at Davin",
+          "body": "Abaddon sides with Aximand in supporting the decision to put Horus in the care of the Serpent Lodge.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Ch. 11"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "Against the Tenth Captain",
+          "body": "Abaddon duels Loken on Isstvan III. After the building collapses he pulls Aximand free and leaves believing Loken is dead.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Ch. 17"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ]
     },
@@ -474,6 +608,28 @@
               "locator": "Part Two, chs. 4–6, Murder relief"
             }
           ]
+        },
+        {
+          "title": "Breaking with the Lodge",
+          "body": "Torgaddon helps Loken recover the blade and later leaves the warrior-lodge when it proposes handing Loken over.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 11 and 18"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "The last duel",
+          "body": "Torgaddon fights beside Loken on Isstvan III. Aximand kills him when the four former Mournival brothers meet in the ruined parliament building.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Ch. 17"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ]
     },
@@ -515,6 +671,28 @@
               "locator": "Dramatis Personae and Part One, chs. 3–4"
             }
           ]
+        },
+        {
+          "title": "A divided Mournival",
+          "body": "Aximand sides with Abaddon over the Serpent Lodge, against Loken and Torgaddon.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Ch. 11"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "Killing a former brother",
+          "body": "Aximand fights and kills Torgaddon. Abaddon then helps him out of the rubble.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Ch. 17"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ]
     },
@@ -558,6 +736,17 @@
               "locator": "Part Two, ch. 3, Bad poetry"
             }
           ]
+        },
+        {
+          "title": "The flight from the flagship",
+          "body": "Oliton escapes with Keeler, Sindermann and Qruze. They reach the Eisenstein after evading the massacre aboard the Vengeful Spirit.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 11–13"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ],
       "quotes": [
@@ -620,6 +809,28 @@
               "locator": "Official extract, p. 14, war-council scene"
             }
           ]
+        },
+        {
+          "title": "The encounter in the archives",
+          "body": "Keeler banishes a warp entity during an investigation with Sindermann and collapses afterwards.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 13–17"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "Flight from the Vengeful Spirit",
+          "body": "Keeler foresees the virus strike and leads Oliton and Sindermann to Qruze before they flee to Garro’s ship.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 10–13"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ],
       "quotes": [
@@ -667,6 +878,28 @@
               "locator": "Part One, chs. 8–10, the attack and aftermath"
             }
           ]
+        },
+        {
+          "title": "Doubts about the Imperial Truth",
+          "body": "Sindermann studies the expedition’s records of Chaos. An investigation with Keeler brings them face to face with a warp entity.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 13–17"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "Escape to the Eisenstein",
+          "body": "Sindermann helps Qruze fight off Maggard, then escapes the flagship with Qruze, Keeler and Oliton.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 12–13"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ],
       "quotes": [
@@ -729,6 +962,17 @@
               "locator": "Official extract, pp. 13–14, Karkasy at the war council"
             }
           ]
+        },
+        {
+          "title": "Silenced after Aureus",
+          "body": "Karkasy writes about the embarkation-deck deaths. Maggard murders him after the Auretian campaign, and the killing is passed off as a suicide.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 13–17 and 21"
+            }
+          ],
+          "revealAfter": "false-gods"
         }
       ]
     },
@@ -781,6 +1025,241 @@
               "locator": "Read It Because and The Story; Book 2, Davin campaign"
             }
           ]
+        },
+        {
+          "title": "The face of Hastur Sejanus",
+          "body": "Erebus steers the Sons of Horus towards the Serpent Lodge and appears to the wounded Horus in the guise of his dead captain. Magnus strips away the disguise.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 9–11 and 13–17"
+            }
+          ],
+          "revealAfter": "false-gods"
+        }
+      ]
+    },
+    {
+      "id": "magnus",
+      "name": "Magnus the Red",
+      "role": "Primarch",
+      "summary": "Primarch of the Thousand Sons and a powerful psyker. He uses his knowledge of the warp to reach his brother Horus on Davin.",
+      "revealAfter": "false-gods",
+      "affiliations": [
+        "thousand-sons"
+      ],
+      "citations": [
+        {
+          "source": "false-gods-chapter-index",
+          "locator": "Part Three, chs. 13–17, Magnus’s intervention"
+        }
+      ],
+      "artwork": "magnus-portrait",
+      "history": [
+        {
+          "title": "A warning in the warp",
+          "body": "Magnus reaches Horus during the Serpent Lodge ritual. He exposes Erebus’s disguise and warns that Horus is seeing visions chosen to turn him against the Emperor.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Three, chs. 13–17"
+            }
+          ],
+          "revealAfter": "false-gods"
+        }
+      ]
+    },
+    {
+      "id": "angron",
+      "name": "Angron",
+      "role": "Primarch",
+      "summary": "The primarch of the World Eaters, who leads the XII Legion in person and drives his warriors into close combat.",
+      "revealAfter": "false-gods",
+      "affiliations": [
+        "world-eaters"
+      ],
+      "citations": [
+        {
+          "source": "false-gods-chapter-index",
+          "locator": "Dramatis Personae; chs. 19–20"
+        }
+      ],
+      "artwork": "angron-portrait",
+      "history": [
+        {
+          "title": "The Auretian Technocracy",
+          "body": "Angron and the World Eaters join Horus’s campaign and lead the final assault. An explosion buries Angron, but he breaks free and attacks while defenders are trying to surrender.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 19–20"
+            }
+          ],
+          "revealAfter": "false-gods"
+        },
+        {
+          "title": "The landing on Isstvan III",
+          "body": "Angron descends with the World Eaters who follow him to kill the survivors of the purge. Horus commits additional Legions to support the ground assault.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 12–13"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
+        }
+      ]
+    },
+    {
+      "id": "saul-tarvitz",
+      "name": "Saul Tarvitz",
+      "role": "Captain",
+      "summary": "An Emperor’s Children captain who serves in the Great Crusade. He forms a friendship with Tarik Torgaddon during the campaign on Murder.",
+      "revealAfter": "horus-rising",
+      "affiliations": [
+        "emperors-children"
+      ],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae and Part Two, the Emperor’s Children on Murder"
+        }
+      ],
+      "artwork": "saul-tarvitz-portrait",
+      "history": [
+        {
+          "title": "Murder",
+          "body": "Tarvitz and Tarik Torgaddon develop a rapport during the war against the Megarachnids.",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, chs. 4–6, Murder relief"
+            }
+          ],
+          "revealAfter": "horus-rising"
+        },
+        {
+          "title": "Warning the loyalists",
+          "body": "Tarvitz discovers the loaded virus bombs. With Garro’s help he reaches the surface and warns the troops still fighting in the Choral City.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 8–11"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
+        },
+        {
+          "title": "The Precentor’s Palace",
+          "body": "Tarvitz leads the resistance, confronts Lucius after the latter’s betrayal and remains with the survivors as Horus bombards the city.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 13–17"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "They’ll remember this.",
+          "revealAfter": "galaxy-in-flames",
+          "source": "galaxy-in-flames-tarvitz-quote",
+          "locator": "Ch. 17, Tarvitz answers a survivor in the Precentor’s Palace"
+        }
+      ]
+    },
+    {
+      "id": "nathaniel-garro",
+      "name": "Nathaniel Garro",
+      "role": "Battle-Captain · 7th Company",
+      "summary": "A Death Guard officer who commands the 7th Company. In the Isstvan system he takes command of the frigate Eisenstein.",
+      "revealAfter": "galaxy-in-flames",
+      "affiliations": [
+        "death-guard"
+      ],
+      "citations": [
+        {
+          "source": "galaxy-in-flames-chapter-index",
+          "locator": "Dramatis Personae; chs. 5 and 9"
+        }
+      ],
+      "artwork": "nathaniel-garro-portrait",
+      "history": [
+        {
+          "title": "The Warsinger and a new command",
+          "body": "Garro is wounded by a Warsinger on Isstvan III and is assigned to the Eisenstein while the assault fleet prepares its next landing.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 5 and 9"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
+        },
+        {
+          "title": "Covering the warning",
+          "body": "Garro believes Tarvitz’s warning about the virus bombs and shoots down his pursuers. He later receives Qruze and the three civilians aboard his frigate.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 9 and 13"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
+        }
+      ]
+    },
+    {
+      "id": "lucius",
+      "name": "Lucius",
+      "role": "13th Company captain · Duelist",
+      "summary": "A swordsman and captain of the Emperor’s Children’s 13th Company. He believes excellence in personal combat is a measure of a warrior’s worth.",
+      "revealAfter": "horus-rising",
+      "affiliations": [
+        "emperors-children"
+      ],
+      "citations": [
+        {
+          "source": "horus-rising-chapter-index",
+          "locator": "Dramatis Personae and Part Two, the Emperor’s Children on Murder"
+        }
+      ],
+      "artwork": "lucius-portrait",
+      "history": [
+        {
+          "title": "The fighting on Murder",
+          "body": "Lucius fights on Murder alongside Saul Tarvitz when the Emperor’s Children arrive to relieve the Blood Angels.",
+          "revealAfter": "horus-rising",
+          "citations": [
+            {
+              "source": "horus-rising-chapter-index",
+              "locator": "Part Two, chs. 1–4, Emperor’s Children relief force"
+            }
+          ]
+        },
+        {
+          "title": "The capture of the palace",
+          "body": "Lucius leads the Emperor’s Children assault on the Precentor’s Palace and kills Vardus Praal. He helps relay the approaching danger after Tarvitz reaches the city.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 8 and 10–11"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
+        },
+        {
+          "title": "The bargain with Eidolon",
+          "body": "Lucius provides information to Eidolon in return for joining the traitor side. Tarvitz confronts him after the betrayal, and Lucius escapes the ensuing fight.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 14–16"
+            }
+          ],
+          "revealAfter": "galaxy-in-flames"
         }
       ]
     }
@@ -1099,7 +1578,154 @@
       "year": 2006,
       "audio": true,
       "focus": "Luna Wolves, Word Bearers · Horus Lupercal, Garviel Loken, Erebus",
-      "source": "false-gods"
+      "source": "false-gods",
+      "legionNames": {
+        "luna-wolves": "Sons of Horus"
+      },
+      "recap": [
+        {
+          "title": "A trap on Davin",
+          "body": "Erebus tells Horus that his former officer Temba has turned against the Imperium. Horus leads the assault on Davin’s moon himself. On the wreck of the Glory of Terra, Temba wounds him with the anathame, the blade Erebus stole from the Interex. The Legion’s Apothecaries cannot stop the bleeding. Loken and Torgaddon recover the blade and realise that Erebus is tied to the wound.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part One, chs. 1–5; Part Two, chs. 6–11, from the Davin war council to the discovery of the blade"
+            }
+          ]
+        },
+        {
+          "title": "The Serpent Lodge and Horus’s choice",
+          "body": "Abaddon and Aximand back the decision to take Horus to the Serpent Lodge. In the visions that follow, Erebus wears the face of the dead Hastur Sejanus and shows Horus a future in which the Emperor is worshipped and Horus is forgotten. Magnus exposes the impersonation and warns his brother that he is being manipulated. Horus recognises that the vision can be misleading and chooses rebellion anyway.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Two, chs. 9–11, the Lodge decision; Part Three, chs. 13–17, visions and Magnus’s warning"
+            }
+          ]
+        },
+        {
+          "title": "Keeler and Sindermann",
+          "body": "While Horus lies in the temple, the expedition’s civilians begin asking their own questions. Karkasy circulates verse about the deaths caused by the Astartes on the embarkation deck. Sindermann and Keeler summon a warp entity while investigating an old text. Keeler drives it back with her faith in the Emperor and collapses.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Three, chs. 13–17, the embarkation-deck poems and the encounter in the archives"
+            }
+          ]
+        },
+        {
+          "title": "Aureus and the plan for Isstvan",
+          "body": "Horus resumes command and engineers a war with the Auretian Technocracy to seize its technology and secure the Mechanicum’s support. Angron and the World Eaters join the assault. After the campaign, Maggard murders Karkasy and his death is presented as a suicide. Horus kills his own documentarist, Petronella Vivar, and gathers his supporters to plan the next operation in the Isstvan system.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Four, chs. 18–21, the Auretian campaign, the killings and the secret meeting"
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "id": "horus",
+          "blurb": "Temba’s blade nearly kills him. Erebus exploits his resentment and fear of being discarded, and Horus chooses to turn against the Emperor.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 6–11 and 13–17, wound and visions"
+            }
+          ]
+        },
+        {
+          "id": "erebus",
+          "blurb": "Engineers the return to Davin, steers the Legion towards the Serpent Lodge, and enters Horus’s visions wearing the face of Hastur Sejanus.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 1–4, 9–11 and 13–17"
+            }
+          ]
+        },
+        {
+          "id": "magnus",
+          "blurb": "Reaches Horus through the warp, unmasks Erebus and warns his brother about what the visions are designed to do.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Three, chs. 13–17, intervention in the vision"
+            }
+          ]
+        },
+        {
+          "id": "loken",
+          "blurb": "Recognises the anathame and sees that the Davin expedition was a trap. Tries with Torgaddon to keep Horus out of the Lodge’s hands.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Two, chs. 9–11, the recovered blade and the split"
+            }
+          ]
+        },
+        {
+          "id": "torgaddon",
+          "blurb": "Helps Loken find the blade, opposes the Lodge’s decision, and later walks out on the warrior-lodge when it moves against Loken.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Ch. 11 and ch. 18"
+            }
+          ]
+        },
+        {
+          "id": "abaddon",
+          "blurb": "Backs the decision to bring Horus to the Serpent Lodge, bringing his conflict with Loken and Torgaddon into the open.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 9–11"
+            }
+          ]
+        },
+        {
+          "id": "aximand",
+          "blurb": "Sides with Abaddon on the Serpent Lodge. A disagreement about saving Horus divides the Mournival into two pairs.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Ch. 11"
+            }
+          ]
+        },
+        {
+          "id": "euphrati-keeler",
+          "blurb": "Continues sharing her faith. She drives back the creature in the archives, then collapses.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Part Three, chs. 13–17"
+            }
+          ]
+        },
+        {
+          "id": "ignace-karkasy",
+          "blurb": "Suspects Erebus’s motives and puts the embarkation-deck deaths into verse. Maggard later kills him.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 1–4, 13–17 and 21"
+            }
+          ]
+        },
+        {
+          "id": "angron",
+          "blurb": "Brings the World Eaters into Horus’s war against the Technocracy. He attacks as surrender is being negotiated, and the final defenders are slaughtered.",
+          "citations": [
+            {
+              "source": "false-gods-chapter-index",
+              "locator": "Chs. 19–20"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "galaxy-in-flames",
@@ -1116,7 +1742,168 @@
       "year": 2006,
       "audio": true,
       "focus": "Luna Wolves · Horus Lupercal, Garviel Loken",
-      "source": "galaxy-in-flames"
+      "source": "galaxy-in-flames",
+      "legionNames": {
+        "luna-wolves": "Sons of Horus"
+      },
+      "recap": [
+        {
+          "title": "Keeler wakes aboard the Vengeful Spirit",
+          "body": "Keeler wakes from the coma that followed the encounter in the archives. Some of the faithful already regard her as a living saint. Sindermann learns that she is in danger and enlists two members of the Dies Irae’s crew to get her away from Maggard.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-text",
+              "locator": "Official extract, opening sermon aboard the Vengeful Spirit"
+            },
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Part One, chs. 1–4, Keeler and the rescue"
+            }
+          ]
+        },
+        {
+          "title": "The purge is disguised as a compliance",
+          "body": "Horus gathers the Sons of Horus, the Emperor’s Children, the Death Guard and the World Eaters to put down a rebellion on Isstvan III. He hand-picks the companies he can least trust to follow him and sends them into the Choral City. Saul Tarvitz stays aboard, investigates the gun decks and realises that his own fleet is preparing to drop virus bombs on the assault force.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 5–8, selection for the first wave and the discovery of the virus bombs"
+            }
+          ]
+        },
+        {
+          "title": "Tarvitz’s warning and the Eisenstein",
+          "body": "Tarvitz takes a Thunderhawk down to Isstvan III to warn those on the ground. Nathaniel Garro uses the Eisenstein to fire on his pursuers and covers his descent. The warning lets some of the troops find shelter before the virus strike and firestorm. Horus also orders the execution of the remembrancers aboard his flagship. Iacton Qruze helps Keeler, Oliton and Sindermann escape to Garro’s ship.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 9–13, Tarvitz reaches the surface and the civilians escape"
+            }
+          ]
+        },
+        {
+          "title": "The survivors force a ground war",
+          "body": "Angron lands with his own troops to finish off the survivors. Horus is forced to commit more of his army to the surface. Tarvitz leads the loyalist defence around the Precentor’s Palace. Lucius, angered by Tarvitz’s rise, gives Eidolon a way into their defences in exchange for a place among the traitors.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 12–16, Angron’s landing, the defence and Lucius’s betrayal"
+            }
+          ]
+        },
+        {
+          "title": "The Mournival turns on itself",
+          "body": "Abaddon fights Loken while Aximand kills Torgaddon. The Dies Irae brings down the building on the fighters before Abaddon can finish Loken, leaving him buried when the book ends. Horus withdraws his troops and bombards the city from orbit. Tarvitz and the remaining defenders face the fire knowing that the Eisenstein got away.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 16–17, the duels, the rubble and the final bombardment"
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "id": "saul-tarvitz",
+          "blurb": "Discovers the virus bombs, gets a warning through and leads the survivors in the Choral City.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 7–13 and 16–17"
+            }
+          ]
+        },
+        {
+          "id": "nathaniel-garro",
+          "blurb": "A wounded Death Guard officer given the Eisenstein. He covers Tarvitz’s descent, takes the fleeing civilians aboard and escapes to carry word of the betrayal.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 5, 9 and 13"
+            }
+          ]
+        },
+        {
+          "id": "horus",
+          "blurb": "Turns a compliance operation into a purge of four Legions. He traps their loyalists between the bombardment and the forces he sends into the city.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 7–8, 11–13 and 17"
+            }
+          ]
+        },
+        {
+          "id": "loken",
+          "blurb": "Survives the first strike and fights with the loyalists until Abaddon wounds him. The book leaves him under the rubble.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 7–12 and 16–17"
+            }
+          ]
+        },
+        {
+          "id": "torgaddon",
+          "blurb": "Stands with Loken and the survivors. He is killed fighting his former Mournival brother Aximand.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 15–17"
+            }
+          ]
+        },
+        {
+          "id": "abaddon",
+          "blurb": "Fights on Horus’s side. At the Choral City he duels Loken and leaves the ruins believing him dead.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 15–17"
+            }
+          ]
+        },
+        {
+          "id": "aximand",
+          "blurb": "Kills Torgaddon in the duel with his former Mournival brothers, then leaves the ruins with Abaddon.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 15–17"
+            }
+          ]
+        },
+        {
+          "id": "angron",
+          "blurb": "Leads the attack on the survivors in person. His landing turns the planned orbital purge into a protracted battle.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 12–13"
+            }
+          ]
+        },
+        {
+          "id": "lucius",
+          "blurb": "Helps take the Precentor’s Palace and relays Tarvitz’s warning. Later betrays the defenders to Eidolon and escapes after a duel with Tarvitz.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 10–11 and 14–16"
+            }
+          ]
+        },
+        {
+          "id": "euphrati-keeler",
+          "blurb": "Foresees the blast and helps lead Oliton and Sindermann to Qruze. The four make it to the Eisenstein.",
+          "citations": [
+            {
+              "source": "galaxy-in-flames-chapter-index",
+              "locator": "Chs. 10–13"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "flight-of-the-eisenstein",
@@ -1345,6 +2132,38 @@
       "publisher": "Black Library",
       "consulted": "Sindermann’s lecture excerpt indexed by Goodreads",
       "url": "https://www.goodreads.com/quotes/839114-great-actions-have-shaped-our-society-sindermann-said-the-greatest"
+    },
+    {
+      "id": "false-gods-chapter-index",
+      "title": "False Gods",
+      "publisher": "Black Library",
+      "consulted": "Novel synopsis and chapter locators indexed by Lexicanum",
+      "url": "https://wh40k.lexicanum.com/wiki/False_Gods#Plot_Summary",
+      "revealAfter": "false-gods"
+    },
+    {
+      "id": "galaxy-in-flames-text",
+      "title": "Galaxy in Flames",
+      "publisher": "Black Library",
+      "consulted": "Official opening extract",
+      "url": "https://www.blacklibrary.com/Downloads/Product/PDF/g/galaxy-in-flames.pdf#page=3",
+      "revealAfter": "galaxy-in-flames"
+    },
+    {
+      "id": "galaxy-in-flames-chapter-index",
+      "title": "Galaxy in Flames",
+      "publisher": "Black Library",
+      "consulted": "Novel synopsis and chapter locators indexed by Lexicanum",
+      "url": "https://wh40k.lexicanum.com/wiki/Galaxy_in_Flames_(Novel)#Plot_Summary",
+      "revealAfter": "galaxy-in-flames"
+    },
+    {
+      "id": "galaxy-in-flames-tarvitz-quote",
+      "title": "Galaxy in Flames",
+      "publisher": "Black Library",
+      "consulted": "End of Chapter 17, excerpt quoted on The Bolter and Chainsword",
+      "url": "https://bolterandchainsword.com/topic/351196-thoughts-on-galaxy-in-flames/",
+      "revealAfter": "galaxy-in-flames"
     }
   ],
   "artwork": [
@@ -1424,6 +2243,46 @@
       "alt": "Portrait of Ignace Karkasy",
       "url": "assets/portraits/ignace-karkasy.webp",
       "credit": "AI-generated interpretive portrait"
+    },
+    {
+      "id": "magnus-portrait",
+      "name": "Magnus the Red",
+      "alt": "Portrait of Magnus the Red",
+      "url": "https://assets.warhammer-community.com/articles/689e6777-1473-484d-a8d5-1fa78bed2186/gnay10uylohedebb.jpg",
+      "credit": "Forge World miniature photographed by Games Workshop",
+      "sourceUrl": "https://assets.warhammer-community.com/articles/689e6777-1473-484d-a8d5-1fa78bed2186/gnay10uylohedebb.jpg"
+    },
+    {
+      "id": "angron-portrait",
+      "name": "Angron",
+      "alt": "Portrait of Angron",
+      "url": "https://assets.warhammer-community.com/articles/689e6777-1473-484d-a8d5-1fa78bed2186/u3obhunzihtv8k7i.jpg",
+      "credit": "Forge World miniature photographed by Games Workshop",
+      "sourceUrl": "https://assets.warhammer-community.com/articles/689e6777-1473-484d-a8d5-1fa78bed2186/u3obhunzihtv8k7i.jpg"
+    },
+    {
+      "id": "saul-tarvitz-portrait",
+      "name": "Saul Tarvitz",
+      "alt": "Portrait of Saul Tarvitz",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/082/296/219/large/alexey-potorochin-saul4000.jpg?1732614663",
+      "credit": "Fan art by Alexey Potorochin",
+      "sourceUrl": "https://potoq.artstation.com/projects/rlOGr5"
+    },
+    {
+      "id": "nathaniel-garro-portrait",
+      "name": "Nathaniel Garro",
+      "alt": "Portrait of Nathaniel Garro",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/070/298/533/large/alexey-potorochin-garro4000.jpg?1702223270",
+      "credit": "Fan art by Alexey Potorochin",
+      "sourceUrl": "https://potoq.artstation.com/projects/XgvmdR"
+    },
+    {
+      "id": "lucius-portrait",
+      "name": "Lucius",
+      "alt": "Portrait of Lucius",
+      "url": "https://assets.warhammer-community.com/articles/f62ffbdb-b0bc-4b8e-814b-0e773735446b/gzfnp6xynvp1uagm.jpg",
+      "credit": "Forge World miniature photographed by Games Workshop",
+      "sourceUrl": "https://assets.warhammer-community.com/articles/f62ffbdb-b0bc-4b8e-814b-0e773735446b/gzfnp6xynvp1uagm.jpg"
     }
   ]
 }

@@ -125,6 +125,10 @@ for (const work of catalog.works) {
   if (work.audioSource) reference('sources', work.audioSource, work.id);
   assert(Number.isFinite(work.chronologyOrder) && text(work.chronology), `Missing work chronology: ${work.id}`);
   validateRoute(work);
+  for (const [id, name] of Object.entries(work.legionNames ?? {})) {
+    reference('legions', id, work.id);
+    assert(text(name), `Missing Legion name for ${id} in ${work.id}`);
+  }
   if (!work.recap) continue;
   assert(work.recap.length && work.characters.length, `Incomplete recap: ${work.id}`);
   for (const entry of work.characters) {

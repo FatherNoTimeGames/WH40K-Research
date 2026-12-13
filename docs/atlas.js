@@ -10,10 +10,12 @@ const views = {
 };
 const options = [['unread', 'Unread'], ['listening', 'Listening'], ['finished', 'Finished']];
 const activeFilters = {};
-const storageKey = 'wh40k-atlas-progress-v1';
+const storageKey = 'wh40k-atlas-progress-v2';
+const legacyStorageKey = 'wh40k-atlas-progress-v1';
 let catalog;
 let records;
 let progress;
+let progressOverrides;
 let map;
 let readingMode = 'route';
 
@@ -295,12 +297,12 @@ function characterLegions(character) {
   return character.affiliations.map(id => records.legions.get(id)).filter(available);
 }
 
-function characterCard(character, summary, sources) {
+function characterCard(character, summary, sources, legionNames = {}) {
   const card = el('article', 'row character-card');
   const body = el('div');
   const title = el(sources ? 'h3' : 'h2');
   title.append(link(character.name, slug('characters', character.id)));
-  const legions = characterLegions(character).map(legion => legion.name);
+  const legions = characterLegions(character).map(legion => legionNames[legion.id] ?? legion.name);
   const identity = [...legions, character.role].filter(Boolean).join(' · ');
   body.append(title, el('p', 'kicker', identity), el('p', '', summary));
   if (sources) body.append(citations(sources));
@@ -438,7 +440,7 @@ function bookRecap(work, content) {
   const rows = el('div', 'rows');
   for (const entry of work.characters) {
     const person = records.characters.get(entry.id);
-    if (available(person)) rows.append(characterCard(person, entry.blurb, entry.citations));
+    if (available(person)) rows.append(characterCard(person, entry.blurb, entry.citations, work.legionNames));
   }
   content.append(rows);
 }
@@ -481,8 +483,7 @@ function reading(id) {
       }
     }
     const state = selection('Progress', options, progress[work.id] || 'unread', value => {
-      progress[work.id] = value;
-      try { localStorage.setItem(storageKey, JSON.stringify(progress)); } catch {}
+      saveProgress(work.id, value);
       render();
       get('content').querySelector('select[data-work="' + work.id + '"]')?.focus();
     });
@@ -517,6 +518,41 @@ function reading(id) {
   const note = el('p', 'muted section-title');
   note.append(link('Black Librarium chart', source.url), ' · Full chart with later storyline names');
   content.append(note);
+}
+
+function readSavedProgress(key) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
+  } catch {}
+  return null;
+}
+
+function restoreProgress() {
+  const saved = readSavedProgress(storageKey);
+  const legacy = saved ? null : readSavedProgress(legacyStorageKey);
+  const validStatus = new Set(options.map(([status]) => status));
+  progress = { ...catalog.progress };
+  progressOverrides = {};
+  for (const work of catalog.works) {
+    const baseline = catalog.progress[work.id] ?? 'unread';
+    const override = saved?.[work.id];
+    const status = override?.baseline === baseline
+      ? override.status
+      : baseline === 'finished' ? undefined : legacy?.[work.id];
+    if (validStatus.has(status) && status !== baseline) {
+      progress[work.id] = status;
+      progressOverrides[work.id] = { baseline, status };
+    }
+  }
+}
+
+function saveProgress(id, status) {
+  const baseline = catalog.progress[id] ?? 'unread';
+  progress[id] = status;
+  if (status === baseline) delete progressOverrides[id];
+  else progressOverrides[id] = { baseline, status };
+  try { localStorage.setItem(storageKey, JSON.stringify(progressOverrides)); } catch {}
 }
 
 function updateProgress() {
@@ -562,12 +598,7 @@ try {
   catalog = await response.json();
   records = Object.fromEntries(Object.entries(catalog).filter(([, value]) => Array.isArray(value)).map(([key, value]) =>
     [key, new Map(value.map(item => [item.id, item]))]));
-  let stored;
-  try { stored = JSON.parse(localStorage.getItem(storageKey)); } catch {}
-  progress = { ...catalog.progress };
-  for (const [id, value] of Object.entries(stored ?? {})) {
-    if (records.works.has(id) && options.some(([status]) => status === value)) progress[id] = value;
-  }
+  restoreProgress();
   get('content').hidden = false;
   render();
   get('loading').hidden = true;

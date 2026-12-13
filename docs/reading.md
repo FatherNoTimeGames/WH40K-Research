@@ -12,4 +12,4 @@ Store earliest relevant narrative placement or chronology comments separately fr
 
 When asked what to listen to next, give the strongest next listen and any relevant eligible alternatives. Include title, book number, series or anthology, and featured Legion and characters when verified. Give only safe cast or faction billing for unread books. Keep outcomes, allegiances, surprises, and later context inside the completed-book cutoff. Use the [current checkpoint](status.md) until the reader confirms a change.
 
-The front end saves progress in the current browser. For a checkpoint to carry into future chats, update `progress` in [the catalog](data/catalog.json) and the reader checkpoint in [status](status.md).
+The front end saves progress changes in the current browser. A newly confirmed repository checkpoint replaces stale browser progress for that book. For a checkpoint to carry into future chats, update `progress` in [the catalog](data/catalog.json) and the reader checkpoint in [status](status.md).
