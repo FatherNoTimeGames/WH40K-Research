@@ -1,0 +1,679 @@
+{
+  "progress": {
+    "horus-rising": "finished",
+    "false-gods": "finished",
+    "galaxy-in-flames": "listening"
+  },
+  "eras": [
+    {
+      "id": "late-great-crusade",
+      "name": "Late Great Crusade"
+    },
+    {
+      "id": "horus-heresy",
+      "name": "Horus Heresy"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "compliance-63-19",
+      "name": "Compliance of Sixty-Three Nineteen"
+    },
+    {
+      "id": "davin-campaign",
+      "name": "Davin campaign"
+    }
+  ],
+  "systems": [
+    {
+      "id": "sol",
+      "name": "Sol System",
+      "pin": [
+        440,
+        359
+      ],
+      "precision": "schematic",
+      "citations": [
+        {
+          "source": "sol",
+          "locator": "Opening paragraphs, on Terra and the Sol System"
+        }
+      ]
+    },
+    {
+      "id": "davin-system",
+      "name": "Davin system",
+      "pin": [
+        710,
+        449
+      ],
+      "precision": "schematic",
+      "citations": [
+        {
+          "source": "davin-finder",
+          "locator": "Davin System, lead and Sources",
+          "status": "awaiting primary verification"
+        }
+      ]
+    },
+    {
+      "id": "isstvan-system",
+      "name": "Isstvan system",
+      "pin": [
+        548,
+        136
+      ],
+      "precision": "schematic",
+      "revealAfter": "galaxy-in-flames",
+      "citations": [
+        {
+          "source": "conquest",
+          "locator": "The Grail Abyss, p. 49"
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "terra",
+      "name": "Terra",
+      "revealAfter": "horus-rising",
+      "kind": "planet",
+      "system": "sol",
+      "pin": [
+        0,
+        0
+      ],
+      "aliases": [
+        "Earth",
+        "Old Earth"
+      ],
+      "summary": "The seat of the Emperor and the point of reference for the expedition's account of compliance.",
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, Loken recounts meeting Sixty-Three Nineteen's envoy"
+        }
+      ]
+    },
+    {
+      "id": "davin",
+      "name": "Davin",
+      "revealAfter": "false-gods",
+      "kind": "planet",
+      "system": "davin-system",
+      "pin": [
+        0,
+        0
+      ],
+      "aliases": [
+        "Sixty-Three Eight",
+        "63-8",
+        "6308"
+      ],
+      "summary": "The world the 63rd Expedition returns to in False Gods.",
+      "citations": [
+        {
+          "source": "false-gods-text",
+          "locator": "Official extract, pp. 6–7, Davin and its expedition designation"
+        }
+      ]
+    },
+    {
+      "id": "davin-moon",
+      "name": "Davin's moon",
+      "revealAfter": "false-gods",
+      "kind": "moon",
+      "parent": "davin",
+      "pin": [
+        66,
+        45
+      ],
+      "aliases": [
+        "Davin moon"
+      ],
+      "summary": "The site of the expedition's fighting near Davin.",
+      "citations": [
+        {
+          "source": "false-gods",
+          "locator": "The Story (publisher synopsis puts the action on Davin)"
+        },
+        {
+          "source": "davin-finder",
+          "locator": "Horus Heresy section, locator for the moon in False Gods",
+          "status": "novel chapter awaiting verification"
+        }
+      ]
+    },
+    {
+      "id": "sixty-three-nineteen",
+      "name": "Sixty-Three Nineteen",
+      "revealAfter": "horus-rising",
+      "kind": "planet",
+      "pin": null,
+      "aliases": [
+        "63-19",
+        "6319"
+      ],
+      "summary": "The opening compliance in Horus Rising. The world claimed that it was Terra.",
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, the envoy and the High City"
+        }
+      ]
+    },
+    {
+      "id": "high-city",
+      "name": "High City",
+      "revealAfter": "horus-rising",
+      "kind": "site",
+      "parent": "sixty-three-nineteen",
+      "pin": null,
+      "aliases": [],
+      "summary": "The city where the Luna Wolves attack the palace.",
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, the ascent to the palace tower"
+        }
+      ]
+    },
+    {
+      "id": "isstvan-iii",
+      "name": "Isstvan III",
+      "kind": "planet",
+      "system": "isstvan-system",
+      "pin": [
+        -31,
+        24
+      ],
+      "aliases": [
+        "Istvaan III",
+        "Isstvan 3"
+      ],
+      "revealAfter": "galaxy-in-flames",
+      "summary": "The planet featured in Galaxy in Flames.",
+      "citations": [
+        {
+          "source": "galaxy-in-flames",
+          "locator": "The Story (publisher synopsis)"
+        }
+      ]
+    },
+    {
+      "id": "isstvan-v",
+      "name": "Isstvan V",
+      "kind": "planet",
+      "system": "isstvan-system",
+      "pin": [
+        62,
+        -30
+      ],
+      "aliases": [
+        "Istvaan V",
+        "Isstvan 5"
+      ],
+      "revealAfter": "fulgrim",
+      "summary": "A setting in Fulgrim.",
+      "citations": [
+        {
+          "source": "fulgrim",
+          "locator": "The Story (publisher synopsis)"
+        }
+      ]
+    }
+  ],
+  "legions": [
+    {
+      "id": "luna-wolves",
+      "name": "Luna Wolves",
+      "revealAfter": "horus-rising",
+      "kind": "legion",
+      "number": "XVI",
+      "summary": "The Legion led by Warmaster Horus, serving with the 63rd Expedition.",
+      "commanders": [
+        "horus"
+      ],
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, Loken's account of the campaign"
+        }
+      ]
+    },
+    {
+      "id": "word-bearers",
+      "name": "Word Bearers",
+      "revealAfter": "false-gods",
+      "kind": "legion",
+      "number": "XVII",
+      "summary": "Erebus serves as a chaplain of this Legion.",
+      "commanders": [],
+      "citations": [
+        {
+          "source": "false-gods",
+          "locator": "Read It Because (publisher synopsis)"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "horus",
+      "name": "Horus Lupercal",
+      "revealAfter": "horus-rising",
+      "affiliations": [
+        "luna-wolves"
+      ],
+      "summary": "Warmaster and commander of the Luna Wolves.",
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, Horus and the 63rd Expedition"
+        }
+      ]
+    },
+    {
+      "id": "loken",
+      "name": "Garviel Loken",
+      "revealAfter": "horus-rising",
+      "affiliations": [
+        "luna-wolves"
+      ],
+      "summary": "A Luna Wolves captain whose account opens Horus Rising.",
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, opening account"
+        }
+      ]
+    },
+    {
+      "id": "erebus",
+      "name": "Erebus",
+      "revealAfter": "false-gods",
+      "affiliations": [
+        "word-bearers"
+      ],
+      "summary": "A Word Bearers chaplain featured in False Gods.",
+      "citations": [
+        {
+          "source": "false-gods",
+          "locator": "Read It Because (publisher synopsis)"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "high-city-assault",
+      "name": "The Luna Wolves take the High City",
+      "era": "late-great-crusade",
+      "campaign": "compliance-63-19",
+      "place": "high-city",
+      "order": 10,
+      "date": {
+        "kind": "approximate",
+        "label": "203rd year of the Great Crusade (Loken’s account)"
+      },
+      "characters": [
+        "horus",
+        "loken"
+      ],
+      "legions": [
+        "luna-wolves"
+      ],
+      "revealAfter": "horus-rising",
+      "summary": "The 63rd Expedition encounters a world that calls itself Terra. Horus leads the assault on its ruler's palace after negotiations fail.",
+      "significance": "Loken's account opens the series with what happens when two human powers claim the same inheritance.",
+      "citations": [
+        {
+          "source": "horus-rising-text",
+          "locator": "Part One, ch. 1, opening date, envoy, and palace assault (extract pp. 3–7)"
+        }
+      ]
+    },
+    {
+      "id": "return-to-davin",
+      "name": "The 63rd Expedition returns to Davin",
+      "era": "late-great-crusade",
+      "campaign": "davin-campaign",
+      "place": "davin",
+      "order": 20,
+      "date": {
+        "kind": "relative",
+        "label": "About sixty years after the original compliance"
+      },
+      "characters": [
+        "horus",
+        "erebus"
+      ],
+      "legions": [
+        "luna-wolves",
+        "word-bearers"
+      ],
+      "revealAfter": "false-gods",
+      "summary": "Erebus brings Horus news about the garrison at Davin and draws the expedition back to a world it had previously brought into compliance.",
+      "significance": "The summons sets up the expedition's next campaign and puts Erebus close to Horus.",
+      "citations": [
+        {
+          "source": "false-gods-text",
+          "locator": "Official extract, pp. 6–7, Loken on the return to Davin"
+        },
+        {
+          "source": "false-gods",
+          "locator": "The Story and Read It Because (publisher synopsis)"
+        },
+        {
+          "source": "davin-finder",
+          "locator": "Horus Heresy section, locator for the summons in False Gods",
+          "status": "novel chapter awaiting verification"
+        }
+      ]
+    },
+    {
+      "id": "davin-moon-fighting",
+      "name": "Horus is wounded at Davin",
+      "era": "late-great-crusade",
+      "campaign": "davin-campaign",
+      "place": "davin-moon",
+      "order": 30,
+      "date": {
+        "kind": "relative",
+        "label": "After the return to Davin"
+      },
+      "characters": [
+        "horus"
+      ],
+      "legions": [
+        "luna-wolves"
+      ],
+      "revealAfter": "false-gods",
+      "summary": "Horus suffers a grievous wound in the fighting on Davin's moon.",
+      "significance": "The injury forces the expedition to decide what it is willing to do to save the Warmaster.",
+      "citations": [
+        {
+          "source": "false-gods",
+          "locator": "The Story (publisher synopsis describes Horus's wound)"
+        },
+        {
+          "source": "davin-finder",
+          "locator": "Horus Heresy section, locator for the moon in False Gods",
+          "status": "novel chapter awaiting verification"
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "id": "horus-heresy-novels",
+      "name": "The Horus Heresy main series"
+    }
+  ],
+  "works": [
+    {
+      "id": "horus-rising",
+      "name": "Horus Rising",
+      "series": "horus-heresy-novels",
+      "number": 1,
+      "type": "novel",
+      "route": "opening",
+      "after": [],
+      "chronology": "Late Great Crusade · opening campaigns",
+      "chronologyOrder": 10,
+      "year": 2006,
+      "audio": true,
+      "focus": "Luna Wolves · Horus Lupercal, Garviel Loken",
+      "source": "horus-rising"
+    },
+    {
+      "id": "false-gods",
+      "name": "False Gods",
+      "series": "horus-heresy-novels",
+      "number": 2,
+      "type": "novel",
+      "route": "opening",
+      "after": [
+        "horus-rising"
+      ],
+      "chronology": "Follows Horus Rising",
+      "chronologyOrder": 20,
+      "year": 2006,
+      "audio": true,
+      "focus": "Luna Wolves, Word Bearers · Horus Lupercal, Garviel Loken, Erebus",
+      "source": "false-gods"
+    },
+    {
+      "id": "galaxy-in-flames",
+      "name": "Galaxy in Flames",
+      "series": "horus-heresy-novels",
+      "number": 3,
+      "type": "novel",
+      "route": "opening",
+      "after": [
+        "false-gods"
+      ],
+      "chronology": "Follows False Gods",
+      "chronologyOrder": 30,
+      "year": 2006,
+      "audio": true,
+      "focus": "Luna Wolves · Horus Lupercal, Garviel Loken",
+      "source": "galaxy-in-flames"
+    },
+    {
+      "id": "flight-of-the-eisenstein",
+      "name": "The Flight of the Eisenstein",
+      "series": "horus-heresy-novels",
+      "number": 4,
+      "type": "novel",
+      "route": "opening",
+      "after": [
+        "galaxy-in-flames"
+      ],
+      "chronology": "Overlaps Book 3 and continues beyond it",
+      "chronologyOrder": 40,
+      "year": 2007,
+      "audio": true,
+      "focus": "Death Guard · Nathaniel Garro",
+      "source": "flight"
+    },
+    {
+      "id": "fulgrim",
+      "name": "Fulgrim",
+      "series": "horus-heresy-novels",
+      "number": 5,
+      "type": "novel",
+      "route": "opening",
+      "after": [
+        "flight-of-the-eisenstein"
+      ],
+      "chronology": "Starts earlier and follows its own overlapping arc",
+      "chronologyOrder": 50,
+      "year": 2007,
+      "audio": true,
+      "focus": "Emperor's Children · Fulgrim",
+      "source": "fulgrim"
+    },
+    {
+      "id": "death-of-a-silversmith",
+      "name": "Death of a Silversmith",
+      "series": "horus-heresy-novels",
+      "number": 22,
+      "collection": "Shadows of Treachery",
+      "type": "short story",
+      "route": "branch",
+      "after": [
+        "galaxy-in-flames"
+      ],
+      "chronology": "Early Heresy · overlapping account",
+      "chronologyOrder": 41,
+      "audio": true,
+      "focus": "Luna Wolves · a remembrancer's perspective",
+      "source": "silversmith",
+      "year": 2012,
+      "audioSource": "shadows-of-treachery"
+    },
+    {
+      "id": "lord-of-the-red-sands",
+      "name": "Lord of the Red Sands",
+      "series": "horus-heresy-novels",
+      "number": 33,
+      "collection": "War Without End",
+      "type": "short story",
+      "route": "branch",
+      "after": [
+        "galaxy-in-flames"
+      ],
+      "chronology": "Overlaps Book 3",
+      "chronologyOrder": 42,
+      "audio": true,
+      "focus": "World Eaters · Angron",
+      "source": "lord-of-the-red-sands",
+      "year": 2013,
+      "audioSource": "war-without-end"
+    },
+    {
+      "id": "final-compliance-63-14",
+      "name": "The Final Compliance of Sixty-Three Fourteen",
+      "series": "horus-heresy-novels",
+      "number": 35,
+      "collection": "Eye of Terra",
+      "type": "short story",
+      "route": "branch",
+      "after": [
+        "galaxy-in-flames"
+      ],
+      "chronology": "Early Heresy · placement to verify",
+      "chronologyOrder": 43,
+      "year": 2014,
+      "audio": true,
+      "focus": "The Warmaster's forces",
+      "source": "eye-of-terra"
+    }
+  ],
+  "sources": [
+    {
+      "id": "horus-rising",
+      "title": "Horus Rising",
+      "publisher": "Black Library",
+      "consulted": "Book metadata",
+      "url": "https://www.blacklibrary.com/series/the-horus-heresy/horus-rising.html"
+    },
+    {
+      "id": "horus-rising-text",
+      "title": "Horus Rising",
+      "publisher": "Black Library",
+      "consulted": "Official text extract",
+      "url": "https://www.blacklibrary.com/Downloads/Product/PDF/h/horus-rising.pdf#page=3"
+    },
+    {
+      "id": "false-gods",
+      "title": "False Gods",
+      "publisher": "Black Library",
+      "consulted": "Publisher synopsis",
+      "url": "https://www.blacklibrary.com/the-horus-heresy/novels/False-Gods-eBook.html"
+    },
+    {
+      "id": "galaxy-in-flames",
+      "title": "Galaxy in Flames",
+      "publisher": "Black Library",
+      "consulted": "Publisher synopsis",
+      "url": "https://www.blacklibrary.com/the-horus-heresy/novels/galaxy-in-flames-ebook.html"
+    },
+    {
+      "id": "flight",
+      "title": "The Flight of the Eisenstein",
+      "publisher": "Black Library",
+      "consulted": "Publisher synopsis",
+      "url": "https://www.blacklibrary.com/the-horus-heresy/HH-Novel-Series/flight-of-the-eisenstein-ebook.html"
+    },
+    {
+      "id": "fulgrim",
+      "title": "Fulgrim",
+      "publisher": "Black Library",
+      "consulted": "Publisher synopsis",
+      "url": "https://www.blacklibrary.com/series/the-horus-heresy/fulgrim-ebook.html"
+    },
+    {
+      "id": "shadows-of-treachery",
+      "title": "Shadows of Treachery",
+      "publisher": "Black Library",
+      "consulted": "Audiobook contents",
+      "url": "https://www.blacklibrary.com/audio/the-horus-heresy-audiobooks/shadows-of-treachery-mp3.html"
+    },
+    {
+      "id": "lord-of-the-red-sands",
+      "title": "Lord of the Red Sands",
+      "publisher": "Black Library",
+      "consulted": "Publisher synopsis",
+      "url": "https://www.blacklibrary.com/all-products/lord-of-the-red-sands-ebook.html"
+    },
+    {
+      "id": "eye-of-terra",
+      "title": "Eye of Terra",
+      "publisher": "Black Library",
+      "consulted": "Contents and audiobook metadata",
+      "url": "https://www.blacklibrary.com/all-products/eye-of-terra-ebook.html"
+    },
+    {
+      "id": "sol",
+      "title": "Even the Death of a Primarch Couldn’t Stop the Traitor Assault on Terra",
+      "publisher": "Warhammer Community",
+      "consulted": "Official geographic context",
+      "revealAfter": "fulgrim",
+      "url": "https://www.warhammer-community.com/en-gb/articles/JgEvH1Ic/the-horus-heresy-even-the-death-of-a-primarch-couldnt-stop-the-traitor-assault-on-terra/"
+    },
+    {
+      "id": "conquest",
+      "title": "The Horus Heresy Book Four: Conquest",
+      "publisher": "Forge World",
+      "consulted": "Official campaign-book extract",
+      "revealAfter": "fulgrim",
+      "url": "https://assets.warhammer-community.com/eng_28-05_warhammer_the_horus_heresy_pages_from_the_black_books_the_conquest_of_the_coronid_deeps-kop8canend-luormutvh3.pdf#page=26"
+    },
+    {
+      "id": "davin-finder",
+      "title": "Davin",
+      "publisher": "Lexicanum",
+      "consulted": "Fan reference used to locate novel and geography sources",
+      "revealAfter": "fulgrim",
+      "url": "https://wh40k.lexicanum.com/wiki/Davin"
+    },
+    {
+      "id": "black-librarium",
+      "title": "The Horus Heresy: Spoiler-Free Reading Order v3.0",
+      "publisher": "Black Librarium",
+      "consulted": "Supplied chart, opening branch and instructions",
+      "url": "https://bolterandchainsword.com/topic/370426-horus-heresy-spoiler-free-reading-order/"
+    },
+    {
+      "id": "publication",
+      "title": "List of Novels",
+      "publisher": "Lexicanum Bibliotheca",
+      "consulted": "Bibliographic lookup for first publication years",
+      "url": "https://catalogue.lexicanum.com/wiki/List_of_Novels"
+    },
+    {
+      "id": "false-gods-text",
+      "title": "False Gods",
+      "publisher": "Black Library",
+      "consulted": "Official text extract",
+      "url": "https://www.blacklibrary.com/Downloads/Product/PDF/f/false-gods.pdf#page=6"
+    },
+    {
+      "id": "silversmith",
+      "title": "Death of a Silversmith",
+      "publisher": "Black Library",
+      "consulted": "Publisher synopsis",
+      "url": "https://www.blacklibrary.com/all-products/death_of_a_silversmith.html"
+    },
+    {
+      "id": "war-without-end",
+      "title": "War Without End",
+      "publisher": "Black Library",
+      "consulted": "Audiobook contents",
+      "url": "https://www.blacklibrary.com/the-horus-heresy/HH-Novel-Series/hh-war-without-end-ebook.html"
+    }
+  ]
+}

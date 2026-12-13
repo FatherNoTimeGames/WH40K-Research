@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101419">
+  <title>Warhammer 40,000 Research Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="atlas.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to research</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#timeline"><span class="brand-mark" aria-hidden="true">✦</span> Warhammer 40,000 <span>Research Atlas</span></a>
+      <nav aria-label="Atlas views">
+        <a href="#timeline" data-view="timeline">Timeline</a>
+        <a href="#map" data-view="map">Map</a>
+        <a href="#characters" data-view="characters">Characters</a>
+        <a href="#legions" data-view="legions">Legions</a>
+        <a href="#reading" data-view="reading">Reading guide</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="workspace" tabindex="-1">
+    <div class="header-grid">
+      <div><h1 id="title">Chronology</h1><p id="intro">Explore events in the order they happened.</p></div>
+      <div class="progress">
+        <a href="#reading" id="progress"></a>
+        <label><input type="checkbox" id="spoilers"> Show all lore</label>
+      </div>
+    </div>
+    <noscript><p>Enable JavaScript to use the atlas. <a href="data/catalog.json">Open the research catalog</a>.</p></noscript>
+    <p id="loading" role="status">Loading the atlas…</p>
+    <section id="content" aria-labelledby="title" hidden></section>
+  </main>
+  <footer class="shell"><a href="https://github.com/FatherNoTimeGames/WH40K-Research">Research repository</a><span>Unofficial fan project</span></footer>
+</body>
+</html>
