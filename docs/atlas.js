@@ -1,3 +1,4 @@
+import { mountAllegiances } from './allegiances.js';
 import { mountMap } from './map.js';
 
 const get = id => document.getElementById(id);
@@ -6,6 +7,7 @@ const views = {
   map: ['Galactic map', 'Choose a world to see its events and related profiles.'],
   characters: ['Characters', 'Follow affiliations and actions across the timeline.'],
   legions: ['Legions', 'Follow commanders, campaigns, and allegiances.'],
+  allegiances: ['Allegiances', 'Follow Legion loyalties through the opening Heresy novels.'],
   reading: ['Reading guide', 'Follow the opening novels or choose a side story.']
 };
 const options = [['unread', 'Unread'], ['listening', 'Listening'], ['finished', 'Finished']];
@@ -277,6 +279,10 @@ function galacticMap(id) {
 function artwork(id, showCredit) {
   const art = records.artwork.get(id);
   const figure = el('figure', 'artwork');
+  if (!art || art.credit.startsWith('AI-generated')) {
+    figure.append(el('span', 'muted', 'Portrait unavailable'));
+    return figure;
+  }
   const image = el('img');
   image.alt = art.alt;
   image.loading = 'lazy';
@@ -588,6 +594,7 @@ function render() {
   if (view === 'timeline') timeline(id);
   else if (view === 'map') galacticMap(id);
   else if (view === 'reading') reading(id);
+  else if (view === 'allegiances') mountAllegiances(get('content'), records, progress, get('spoilers').checked, finished);
   else if (view === 'characters') characters(id);
   else legions(id);
 }
